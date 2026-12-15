@@ -1,0 +1,3762 @@
+[
+  {
+    "title": "Starter Problems",
+    "score": "1300 / 1300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Addition",
+        "href": "/problem/332/",
+        "score": "100",
+        "slug": 332,
+        "pdf": "332_statement.pdf"
+      },
+      {
+        "name": "Sitting or Standing?",
+        "href": "/problem/330/",
+        "score": "100",
+        "slug": 330,
+        "pdf": "330_statement.pdf"
+      },
+      {
+        "name": "Mixed Fraction",
+        "href": "/problem/329/",
+        "score": "100",
+        "slug": 329,
+        "pdf": "329_statement.pdf"
+      },
+      {
+        "name": "The Tremendous Tak-Tak Tree",
+        "href": "/problem/331/",
+        "score": "100",
+        "slug": 331,
+        "pdf": "331_statement.pdf"
+      },
+      {
+        "name": "Counting to Infinity",
+        "href": "/problem/324/",
+        "score": "100",
+        "slug": 324,
+        "pdf": "324_statement.pdf"
+      },
+      {
+        "name": "A Dish Best Served Cold",
+        "href": "/problem/328/",
+        "score": "100",
+        "slug": 328,
+        "pdf": "328_statement.pdf"
+      },
+      {
+        "name": "Drought",
+        "href": "/problem/340/",
+        "score": "100",
+        "slug": 340,
+        "pdf": "340_statement.pdf"
+      },
+      {
+        "name": "Encyclopedia",
+        "href": "/problem/325/",
+        "score": "100",
+        "slug": 325,
+        "pdf": "325_statement.pdf"
+      },
+      {
+        "name": "Dictionary",
+        "href": "/problem/338/",
+        "score": "100",
+        "slug": 338,
+        "pdf": "338_statement.pdf"
+      },
+      {
+        "name": "Triple Hunting",
+        "href": "/problem/334/",
+        "score": "100",
+        "slug": 334,
+        "pdf": "334_statement.pdf"
+      },
+      {
+        "name": "Friendlist",
+        "href": "/problem/333/",
+        "score": "100",
+        "slug": 333,
+        "pdf": "333_statement.pdf"
+      },
+      {
+        "name": "Palindrome",
+        "href": "/problem/1415/",
+        "score": "100",
+        "slug": 1415,
+        "pdf": "1415_statement.pdf"
+      },
+      {
+        "name": "A Mindbending Scenario",
+        "href": "/problem/336/",
+        "score": "100",
+        "slug": 336,
+        "pdf": "336_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Starter Set I: AIO problems",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Ninjas",
+        "href": "/problem/212/",
+        "score": "100",
+        "slug": 212,
+        "pdf": "212_statement.pdf"
+      },
+      {
+        "name": "Pirates",
+        "href": "/problem/262/",
+        "score": "100",
+        "slug": 262,
+        "pdf": "262_statement.pdf"
+      },
+      {
+        "name": "Street Construction",
+        "href": "/problem/265/",
+        "score": "100",
+        "slug": 265,
+        "pdf": "265_statement.pdf"
+      },
+      {
+        "name": "Missing Mango",
+        "href": "/problem/204/",
+        "score": "100",
+        "slug": 204,
+        "pdf": "204_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Starter Set I: AIO problems (Challenge!)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Vases",
+        "href": "/problem/3/",
+        "score": "100",
+        "slug": 3,
+        "pdf": "3_statement.pdf"
+      },
+      {
+        "name": "NORT",
+        "href": "/problem/303/",
+        "score": "100",
+        "slug": 303,
+        "pdf": "303_statement.pdf"
+      },
+      {
+        "name": "Snap Dragons II",
+        "href": "/problem/23/",
+        "score": "100",
+        "slug": 23,
+        "pdf": "23_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Starter Set II: AIO problems",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Culture",
+        "href": "/problem/982/",
+        "score": "100",
+        "slug": 982,
+        "pdf": "982_statement.pdf"
+      },
+      {
+        "name": "Cute Numbers",
+        "href": "/problem/175/",
+        "score": "100",
+        "slug": 175,
+        "pdf": "175_statement.pdf"
+      },
+      {
+        "name": "Ladybugs",
+        "href": "/problem/309/",
+        "score": "100",
+        "slug": 309,
+        "pdf": "309_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Starter Set II: AIO problems (Challenge!)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Fashion Statement",
+        "href": "/problem/121/",
+        "score": "100",
+        "slug": 121,
+        "pdf": "121_statement.pdf"
+      },
+      {
+        "name": "Art Class II",
+        "href": "/problem/1099/",
+        "score": "100",
+        "slug": 1099,
+        "pdf": "1099_statement.pdf"
+      },
+      {
+        "name": "Hailstone Sequences",
+        "href": "/problem/795/",
+        "score": "100",
+        "slug": 795,
+        "pdf": "795_statement.pdf"
+      },
+      {
+        "name": "Nomnomnom",
+        "href": "/problem/39/",
+        "score": "100",
+        "slug": 39,
+        "pdf": "39_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Starter Set IV: AIO problems",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Castle Cavalry",
+        "href": "/problem/321/",
+        "score": "100",
+        "slug": 321,
+        "pdf": "321_statement.pdf"
+      },
+      {
+        "name": "Robot Vacuum",
+        "href": "/problem/1098/",
+        "score": "100",
+        "slug": 1098,
+        "pdf": "1098_statement.pdf"
+      },
+      {
+        "name": "Genius",
+        "href": "/problem/800/",
+        "score": "100",
+        "slug": 800,
+        "pdf": "800_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Starter Set IV: AIO problems (Challenge!)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Snap Dragons",
+        "href": "/problem/247/",
+        "score": "100",
+        "slug": 247,
+        "pdf": "247_statement.pdf"
+      },
+      {
+        "name": "Melody",
+        "href": "/problem/1097/",
+        "score": "100",
+        "slug": 1097,
+        "pdf": "1097_statement.pdf"
+      },
+      {
+        "name": "Chimera II",
+        "href": "/problem/308/",
+        "score": "100",
+        "slug": 308,
+        "pdf": "308_statement.pdf"
+      },
+      {
+        "name": "Choreography",
+        "href": "/problem/107/",
+        "score": "100",
+        "slug": 107,
+        "pdf": "107_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Introductory AIO problems I",
+    "score": "800 / 800",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Cute Numbers",
+        "href": "/problem/175/",
+        "score": "100",
+        "slug": 175,
+        "pdf": "175_statement.pdf"
+      },
+      {
+        "name": "Ladybugs",
+        "href": "/problem/309/",
+        "score": "100",
+        "slug": 309,
+        "pdf": "309_statement.pdf"
+      },
+      {
+        "name": "Ninjas",
+        "href": "/problem/212/",
+        "score": "100",
+        "slug": 212,
+        "pdf": "212_statement.pdf"
+      },
+      {
+        "name": "Vases",
+        "href": "/problem/3/",
+        "score": "100",
+        "slug": 3,
+        "pdf": "3_statement.pdf"
+      },
+      {
+        "name": "Pirates",
+        "href": "/problem/262/",
+        "score": "100",
+        "slug": 262,
+        "pdf": "262_statement.pdf"
+      },
+      {
+        "name": "NORT",
+        "href": "/problem/303/",
+        "score": "100",
+        "slug": 303,
+        "pdf": "303_statement.pdf"
+      },
+      {
+        "name": "Fashion Statement",
+        "href": "/problem/121/",
+        "score": "100",
+        "slug": 121,
+        "pdf": "121_statement.pdf"
+      },
+      {
+        "name": "Snap Dragons II",
+        "href": "/problem/23/",
+        "score": "100",
+        "slug": 23,
+        "pdf": "23_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO Invitational Sample Paper I",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Conga Line (Redux)",
+        "href": "/problem/1755/",
+        "score": "100",
+        "slug": 1755,
+        "pdf": "1755_statement.pdf"
+      },
+      {
+        "name": "AIOLI",
+        "href": "/problem/478/",
+        "score": "100",
+        "slug": 478,
+        "pdf": "478_statement.pdf"
+      },
+      {
+        "name": "Get Rich Quick",
+        "href": "/problem/1753/",
+        "score": "100",
+        "slug": 1753,
+        "pdf": "1753_statement.pdf"
+      },
+      {
+        "name": "Pairing Cards 2",
+        "href": "/problem/1754/",
+        "score": "100",
+        "slug": 1754,
+        "pdf": "1754_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO Invitational Sample Paper II",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Snap Dragons: Accumulate",
+        "href": "/problem/1080/",
+        "score": "100",
+        "slug": 1080,
+        "pdf": "1080_statement.pdf"
+      },
+      {
+        "name": "Magic Slime",
+        "href": "/problem/1758/",
+        "score": "100",
+        "slug": 1758,
+        "pdf": "1758_statement.pdf"
+      },
+      {
+        "name": "Beautiful Buildings 2",
+        "href": "/problem/1757/",
+        "score": "100",
+        "slug": 1757,
+        "pdf": "1757_statement.pdf"
+      },
+      {
+        "name": "Forest Frequencies",
+        "href": "/problem/1756/",
+        "score": "100",
+        "slug": 1756,
+        "pdf": "1756_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2026",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Jump on Platforms",
+        "href": "/problem/1750/",
+        "score": "100",
+        "slug": 1750,
+        "pdf": "1750_statement.pdf"
+      },
+      {
+        "name": "IGM",
+        "href": "/problem/1749/",
+        "score": "100",
+        "slug": 1749,
+        "pdf": "1749_statement.pdf"
+      },
+      {
+        "name": "Discount Destinations",
+        "href": "/problem/1748/",
+        "score": "100",
+        "slug": 1748,
+        "pdf": "1748_statement.pdf"
+      },
+      {
+        "name": "Sunday Drive II",
+        "href": "/problem/1752/",
+        "score": "100",
+        "slug": 1752,
+        "pdf": "1752_statement.pdf"
+      },
+      {
+        "name": "Prime Minister",
+        "href": "/problem/1751/",
+        "score": "100",
+        "slug": 1751,
+        "pdf": "1751_statement.pdf"
+      },
+      {
+        "name": "Mundane Square",
+        "href": "/problem/1747/",
+        "score": "100",
+        "slug": 1747,
+        "pdf": "1747_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2025",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Soccer Match",
+        "href": "/problem/1621/",
+        "score": "100",
+        "slug": 1621,
+        "pdf": "1621_statement.pdf"
+      },
+      {
+        "name": "Buried Treasure",
+        "href": "/problem/1617/",
+        "score": "100",
+        "slug": 1617,
+        "pdf": "1617_statement.pdf"
+      },
+      {
+        "name": "Off the Track",
+        "href": "/problem/1619/",
+        "score": "100",
+        "slug": 1619,
+        "pdf": "1619_statement.pdf"
+      },
+      {
+        "name": "ORAC",
+        "href": "/problem/1618/",
+        "score": "100",
+        "slug": 1618,
+        "pdf": "1618_statement.pdf"
+      },
+      {
+        "name": "Pairing Cards",
+        "href": "/problem/1622/",
+        "score": "100",
+        "slug": 1622,
+        "pdf": "1622_statement.pdf"
+      },
+      {
+        "name": "Robot Writing",
+        "href": "/problem/1620/",
+        "score": "100",
+        "slug": 1620,
+        "pdf": "1620_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2024",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Javelin",
+        "href": "/problem/1463/",
+        "score": "100",
+        "slug": 1463,
+        "pdf": "1463_statement.pdf"
+      },
+      {
+        "name": "Subbookkeeper",
+        "href": "/problem/1464/",
+        "score": "100",
+        "slug": 1464,
+        "pdf": "1464_statement.pdf"
+      },
+      {
+        "name": "Shopping Spree",
+        "href": "/problem/1465/",
+        "score": "100",
+        "slug": 1465,
+        "pdf": "1465_statement.pdf"
+      },
+      {
+        "name": "Backpacking",
+        "href": "/problem/1461/",
+        "score": "100",
+        "slug": 1461,
+        "pdf": "1461_statement.pdf"
+      },
+      {
+        "name": "Tennis Robot II",
+        "href": "/problem/1466/",
+        "score": "100",
+        "slug": 1466,
+        "pdf": "1466_statement.pdf"
+      },
+      {
+        "name": "Atlantis III: Twin Rivers",
+        "href": "/problem/1462/",
+        "score": "100",
+        "slug": 1462,
+        "pdf": "1462_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2023",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "TeleTrip",
+        "href": "/problem/1299/",
+        "score": "100",
+        "slug": 1299,
+        "pdf": "1299_statement.pdf"
+      },
+      {
+        "name": "Distincto's Raffle",
+        "href": "/problem/1302/",
+        "score": "100",
+        "slug": 1302,
+        "pdf": "1302_statement.pdf"
+      },
+      {
+        "name": "Making Bank",
+        "href": "/problem/1297/",
+        "score": "100",
+        "slug": 1297,
+        "pdf": "1297_statement.pdf"
+      },
+      {
+        "name": "Shoptimality",
+        "href": "/problem/1301/",
+        "score": "100",
+        "slug": 1301,
+        "pdf": "1301_statement.pdf"
+      },
+      {
+        "name": "Wheeling and Dealing",
+        "href": "/problem/1298/",
+        "score": "100",
+        "slug": 1298,
+        "pdf": "1298_statement.pdf"
+      },
+      {
+        "name": "Yet Another Lights Problem",
+        "href": "/problem/1300/",
+        "score": "100",
+        "slug": 1300,
+        "pdf": "1300_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2022",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Election II",
+        "href": "/problem/1193/",
+        "score": "100",
+        "slug": 1193,
+        "pdf": "1193_statement.pdf"
+      },
+      {
+        "name": "Level Ground",
+        "href": "/problem/1195/",
+        "score": "100",
+        "slug": 1195,
+        "pdf": "1195_statement.pdf"
+      },
+      {
+        "name": "TSP",
+        "href": "/problem/1196/",
+        "score": "100",
+        "slug": 1196,
+        "pdf": "1196_statement.pdf"
+      },
+      {
+        "name": "Beautiful Buildings",
+        "href": "/problem/1194/",
+        "score": "100",
+        "slug": 1194,
+        "pdf": "1194_statement.pdf"
+      },
+      {
+        "name": "Composing Pyramids",
+        "href": "/problem/1197/",
+        "score": "100",
+        "slug": 1197,
+        "pdf": "1197_statement.pdf"
+      },
+      {
+        "name": "Spaceship Shuffle",
+        "href": "/problem/1198/",
+        "score": "100",
+        "slug": 1198,
+        "pdf": "1198_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2021",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Robot Vacuum",
+        "href": "/problem/1098/",
+        "score": "100",
+        "slug": 1098,
+        "pdf": "1098_statement.pdf"
+      },
+      {
+        "name": "Art Class II",
+        "href": "/problem/1099/",
+        "score": "100",
+        "slug": 1099,
+        "pdf": "1099_statement.pdf"
+      },
+      {
+        "name": "Melody",
+        "href": "/problem/1097/",
+        "score": "100",
+        "slug": 1097,
+        "pdf": "1097_statement.pdf"
+      },
+      {
+        "name": "Social Distancing",
+        "href": "/problem/1102/",
+        "score": "100",
+        "slug": 1102,
+        "pdf": "1102_statement.pdf"
+      },
+      {
+        "name": "Space Mission",
+        "href": "/problem/1101/",
+        "score": "100",
+        "slug": 1101,
+        "pdf": "1101_statement.pdf"
+      },
+      {
+        "name": "Laser Cutter",
+        "href": "/problem/1100/",
+        "score": "100",
+        "slug": 1100,
+        "pdf": "1100_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2020",
+    "score": "588 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Baubles",
+        "href": "/problem/209/",
+        "score": "100",
+        "slug": 209,
+        "pdf": "209_statement.pdf"
+      },
+      {
+        "name": "Cookies",
+        "href": "/problem/13/",
+        "score": "100",
+        "slug": 13,
+        "pdf": "13_statement.pdf"
+      },
+      {
+        "name": "Ghost Encounters",
+        "href": "/problem/211/",
+        "score": "100",
+        "slug": 211,
+        "pdf": "211_statement.pdf"
+      },
+      {
+        "name": "Tennis Robot",
+        "href": "/problem/216/",
+        "score": "100",
+        "slug": 216,
+        "pdf": "216_statement.pdf"
+      },
+      {
+        "name": "Ladybugs II",
+        "href": "/problem/210/",
+        "score": "100",
+        "slug": 210,
+        "pdf": "210_statement.pdf"
+      },
+      {
+        "name": "Beach Umbrellas",
+        "href": "/problem/238/",
+        "score": "88",
+        "slug": 238,
+        "pdf": "238_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2019",
+    "score": "600 / 600",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Vases",
+        "href": "/problem/3/",
+        "score": "100",
+        "slug": 3,
+        "pdf": "3_statement.pdf"
+      },
+      {
+        "name": "RPS",
+        "href": "/problem/112/",
+        "score": "100",
+        "slug": 112,
+        "pdf": "112_statement.pdf"
+      },
+      {
+        "name": "Hiring Monks",
+        "href": "/problem/165/",
+        "score": "100",
+        "slug": 165,
+        "pdf": "165_statement.pdf"
+      },
+      {
+        "name": "Medusa's Snakes",
+        "href": "/problem/50/",
+        "score": "100",
+        "slug": 50,
+        "pdf": "50_statement.pdf"
+      },
+      {
+        "name": "Evading Capture",
+        "href": "/problem/106/",
+        "score": "100",
+        "slug": 106,
+        "pdf": "106_statement.pdf"
+      },
+      {
+        "name": "Lollipops, Sweets and Chocolates II",
+        "href": "/problem/147/",
+        "score": "100",
+        "slug": 147,
+        "pdf": "147_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2018 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Street Construction",
+        "href": "/problem/265/",
+        "score": "100",
+        "slug": 265,
+        "pdf": "265_statement.pdf"
+      },
+      {
+        "name": "Castle Cavalry",
+        "href": "/problem/321/",
+        "score": "100",
+        "slug": 321,
+        "pdf": "321_statement.pdf"
+      },
+      {
+        "name": "Cloud Cover",
+        "href": "/problem/154/",
+        "score": "100",
+        "slug": 154,
+        "pdf": "154_statement.pdf"
+      },
+      {
+        "name": "Janitor",
+        "href": "/problem/53/",
+        "score": "100",
+        "slug": 53,
+        "pdf": "53_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2018 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Street Construction",
+        "href": "/problem/265/",
+        "score": "100",
+        "slug": 265,
+        "pdf": "265_statement.pdf"
+      },
+      {
+        "name": "Cloud Cover",
+        "href": "/problem/154/",
+        "score": "100",
+        "slug": 154,
+        "pdf": "154_statement.pdf"
+      },
+      {
+        "name": "Janitor",
+        "href": "/problem/53/",
+        "score": "100",
+        "slug": 53,
+        "pdf": "53_statement.pdf"
+      },
+      {
+        "name": "Detective",
+        "href": "/problem/130/",
+        "score": "100",
+        "slug": 130,
+        "pdf": "130_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2017 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Missing Mango",
+        "href": "/problem/204/",
+        "score": "100",
+        "slug": 204,
+        "pdf": "204_statement.pdf"
+      },
+      {
+        "name": "Tag",
+        "href": "/problem/225/",
+        "score": "100",
+        "slug": 225,
+        "pdf": "225_statement.pdf"
+      },
+      {
+        "name": "Snake Charmer",
+        "href": "/problem/122/",
+        "score": "100",
+        "slug": 122,
+        "pdf": "122_statement.pdf"
+      },
+      {
+        "name": "Chimera II",
+        "href": "/problem/308/",
+        "score": "100",
+        "slug": 308,
+        "pdf": "308_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2017 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Concealed Coconut",
+        "href": "/problem/4/",
+        "score": "100",
+        "slug": 4,
+        "pdf": "4_statement.pdf"
+      },
+      {
+        "name": "Snake Charmer",
+        "href": "/problem/122/",
+        "score": "100",
+        "slug": 122,
+        "pdf": "122_statement.pdf"
+      },
+      {
+        "name": "Chimera II",
+        "href": "/problem/308/",
+        "score": "100",
+        "slug": 308,
+        "pdf": "308_statement.pdf"
+      },
+      {
+        "name": "Lollipops, Sweets and Chocolates",
+        "href": "/problem/168/",
+        "score": "100",
+        "slug": 168,
+        "pdf": "168_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2016 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Magic Squares",
+        "href": "/problem/141/",
+        "score": "100",
+        "slug": 141,
+        "pdf": "141_statement.pdf"
+      },
+      {
+        "name": "Farmer Drama",
+        "href": "/problem/240/",
+        "score": "100",
+        "slug": 240,
+        "pdf": "240_statement.pdf"
+      },
+      {
+        "name": "Sculpture II",
+        "href": "/problem/139/",
+        "score": "100",
+        "slug": 139,
+        "pdf": "139_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2016 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Probe",
+        "href": "/problem/75/",
+        "score": "100",
+        "slug": 75,
+        "pdf": "75_statement.pdf"
+      },
+      {
+        "name": "Balancing Aeroplanes II",
+        "href": "/problem/101/",
+        "score": "100",
+        "slug": 101,
+        "pdf": "101_statement.pdf"
+      },
+      {
+        "name": "Carmen Sanfrancisco II: Bank Robbing",
+        "href": "/problem/8/",
+        "score": "100",
+        "slug": 8,
+        "pdf": "8_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2015 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Snap Dragons II",
+        "href": "/problem/23/",
+        "score": "100",
+        "slug": 23,
+        "pdf": "23_statement.pdf"
+      },
+      {
+        "name": "Wet Chairs",
+        "href": "/problem/244/",
+        "score": "100",
+        "slug": 244,
+        "pdf": "244_statement.pdf"
+      },
+      {
+        "name": "Ruckus League",
+        "href": "/problem/27/",
+        "score": "100",
+        "slug": 27,
+        "pdf": "27_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2015 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Wet Chairs",
+        "href": "/problem/244/",
+        "score": "100",
+        "slug": 244,
+        "pdf": "244_statement.pdf"
+      },
+      {
+        "name": "Ruckus League",
+        "href": "/problem/27/",
+        "score": "100",
+        "slug": 27,
+        "pdf": "27_statement.pdf"
+      },
+      {
+        "name": "Snap Dragons III: Binary Snap",
+        "href": "/problem/274/",
+        "score": "100",
+        "slug": 274,
+        "pdf": "274_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2014 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Pygmy Hippos",
+        "href": "/problem/203/",
+        "score": "100",
+        "slug": 203,
+        "pdf": "203_statement.pdf"
+      },
+      {
+        "name": "Corey's Party",
+        "href": "/problem/199/",
+        "score": "100",
+        "slug": 199,
+        "pdf": "199_statement.pdf"
+      },
+      {
+        "name": "Chimera",
+        "href": "/problem/72/",
+        "score": "100",
+        "slug": 72,
+        "pdf": "72_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2014 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Giant Hippos",
+        "href": "/problem/378/",
+        "score": "100",
+        "slug": 378,
+        "pdf": "378_statement.pdf"
+      },
+      {
+        "name": "Chimera",
+        "href": "/problem/72/",
+        "score": "100",
+        "slug": 72,
+        "pdf": "72_statement.pdf"
+      },
+      {
+        "name": "Wormhole",
+        "href": "/problem/131/",
+        "score": "100",
+        "slug": 131,
+        "pdf": "131_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2013 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Archery",
+        "href": "/problem/220/",
+        "score": "100",
+        "slug": 220,
+        "pdf": "220_statement.pdf"
+      },
+      {
+        "name": "Frog",
+        "href": "/problem/158/",
+        "score": "100",
+        "slug": 158,
+        "pdf": "158_statement.pdf"
+      },
+      {
+        "name": "Save-It",
+        "href": "/problem/295/",
+        "score": "100",
+        "slug": 295,
+        "pdf": "295_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2013 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Frog",
+        "href": "/problem/158/",
+        "score": "100",
+        "slug": 158,
+        "pdf": "158_statement.pdf"
+      },
+      {
+        "name": "Save-It",
+        "href": "/problem/295/",
+        "score": "100",
+        "slug": 295,
+        "pdf": "295_statement.pdf"
+      },
+      {
+        "name": "Artclass",
+        "href": "/problem/172/",
+        "score": "100",
+        "slug": 172,
+        "pdf": "172_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2012 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "NORT",
+        "href": "/problem/303/",
+        "score": "100",
+        "slug": 303,
+        "pdf": "303_statement.pdf"
+      },
+      {
+        "name": "Cabinet Shuffle",
+        "href": "/problem/250/",
+        "score": "100",
+        "slug": 250,
+        "pdf": "250_statement.pdf"
+      },
+      {
+        "name": "King Arthur II",
+        "href": "/problem/117/",
+        "score": "100",
+        "slug": 117,
+        "pdf": "117_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2012 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Posters",
+        "href": "/problem/283/",
+        "score": "100",
+        "slug": 283,
+        "pdf": "283_statement.pdf"
+      },
+      {
+        "name": "Cabinet Shuffle",
+        "href": "/problem/250/",
+        "score": "100",
+        "slug": 250,
+        "pdf": "250_statement.pdf"
+      },
+      {
+        "name": "Awesome Frog",
+        "href": "/problem/48/",
+        "score": "100",
+        "slug": 48,
+        "pdf": "48_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2011 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Pirates",
+        "href": "/problem/262/",
+        "score": "100",
+        "slug": 262,
+        "pdf": "262_statement.pdf"
+      },
+      {
+        "name": "Sleight of Hand",
+        "href": "/problem/300/",
+        "score": "100",
+        "slug": 300,
+        "pdf": "300_statement.pdf"
+      },
+      {
+        "name": "Tickets",
+        "href": "/problem/246/",
+        "score": "100",
+        "slug": 246,
+        "pdf": "246_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2011 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Alien",
+        "href": "/problem/268/",
+        "score": "100",
+        "slug": 268,
+        "pdf": "268_statement.pdf"
+      },
+      {
+        "name": "Slicing Paradise",
+        "href": "/problem/162/",
+        "score": "100",
+        "slug": 162,
+        "pdf": "162_statement.pdf"
+      },
+      {
+        "name": "Restaurants II",
+        "href": "/problem/296/",
+        "score": "100",
+        "slug": 296,
+        "pdf": "296_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2010 (Intermediate)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Ninjas",
+        "href": "/problem/212/",
+        "score": "100",
+        "slug": 212,
+        "pdf": "212_statement.pdf"
+      },
+      {
+        "name": "Choreography",
+        "href": "/problem/107/",
+        "score": "100",
+        "slug": 107,
+        "pdf": "107_statement.pdf"
+      },
+      {
+        "name": "Oil",
+        "href": "/problem/57/",
+        "score": "100",
+        "slug": 57,
+        "pdf": "57_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2010 (Senior)",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Heatwave",
+        "href": "/problem/226/",
+        "score": "100",
+        "slug": 226,
+        "pdf": "226_statement.pdf"
+      },
+      {
+        "name": "Snap Dragons",
+        "href": "/problem/247/",
+        "score": "100",
+        "slug": 247,
+        "pdf": "247_statement.pdf"
+      },
+      {
+        "name": "Island",
+        "href": "/problem/230/",
+        "score": "100",
+        "slug": 230,
+        "pdf": "230_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2009 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Travelling Salesperson",
+        "href": "/problem/10/",
+        "score": "100",
+        "slug": 10,
+        "pdf": "10_statement.pdf"
+      },
+      {
+        "name": "Nomnomnom",
+        "href": "/problem/39/",
+        "score": "100",
+        "slug": 39,
+        "pdf": "39_statement.pdf"
+      },
+      {
+        "name": "Safe Cracking",
+        "href": "/problem/70/",
+        "score": "100",
+        "slug": 70,
+        "pdf": "70_statement.pdf"
+      },
+      {
+        "name": "Carmen Sanfrancisco",
+        "href": "/problem/301/",
+        "score": "100",
+        "slug": 301,
+        "pdf": "301_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2009 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Nomnomnom",
+        "href": "/problem/39/",
+        "score": "100",
+        "slug": 39,
+        "pdf": "39_statement.pdf"
+      },
+      {
+        "name": "Treasure Hunt",
+        "href": "/problem/56/",
+        "score": "100",
+        "slug": 56,
+        "pdf": "56_statement.pdf"
+      },
+      {
+        "name": "Carmen Sanfrancisco",
+        "href": "/problem/301/",
+        "score": "100",
+        "slug": 301,
+        "pdf": "301_statement.pdf"
+      },
+      {
+        "name": "No (One) Left",
+        "href": "/problem/62/",
+        "score": "100",
+        "slug": 62,
+        "pdf": "62_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2008 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Ladybugs",
+        "href": "/problem/309/",
+        "score": "100",
+        "slug": 309,
+        "pdf": "309_statement.pdf"
+      },
+      {
+        "name": "Atlantis Rising",
+        "href": "/problem/149/",
+        "score": "100",
+        "slug": 149,
+        "pdf": "149_statement.pdf"
+      },
+      {
+        "name": "Settling Debts",
+        "href": "/problem/261/",
+        "score": "100",
+        "slug": 261,
+        "pdf": "261_statement.pdf"
+      },
+      {
+        "name": "Crowd Surfing",
+        "href": "/problem/288/",
+        "score": "100",
+        "slug": 288,
+        "pdf": "288_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2008 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Settling Debts",
+        "href": "/problem/261/",
+        "score": "100",
+        "slug": 261,
+        "pdf": "261_statement.pdf"
+      },
+      {
+        "name": "Crowd Surfing",
+        "href": "/problem/288/",
+        "score": "100",
+        "slug": 288,
+        "pdf": "288_statement.pdf"
+      },
+      {
+        "name": "Chocolate Shop",
+        "href": "/problem/21/",
+        "score": "100",
+        "slug": 21,
+        "pdf": "21_statement.pdf"
+      },
+      {
+        "name": "Russian Dolls",
+        "href": "/problem/319/",
+        "score": "100",
+        "slug": 319,
+        "pdf": "319_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2007 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Wetlands",
+        "href": "/problem/34/",
+        "score": "100",
+        "slug": 34,
+        "pdf": "34_statement.pdf"
+      },
+      {
+        "name": "Superphone",
+        "href": "/problem/6/",
+        "score": "100",
+        "slug": 6,
+        "pdf": "6_statement.pdf"
+      },
+      {
+        "name": "Mansion",
+        "href": "/problem/104/",
+        "score": "100",
+        "slug": 104,
+        "pdf": "104_statement.pdf"
+      },
+      {
+        "name": "Invasion",
+        "href": "/problem/257/",
+        "score": "100",
+        "slug": 257,
+        "pdf": "257_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2007 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Mansion",
+        "href": "/problem/104/",
+        "score": "100",
+        "slug": 104,
+        "pdf": "104_statement.pdf"
+      },
+      {
+        "name": "Invasion",
+        "href": "/problem/257/",
+        "score": "100",
+        "slug": 257,
+        "pdf": "257_statement.pdf"
+      },
+      {
+        "name": "Restaurants",
+        "href": "/problem/272/",
+        "score": "100",
+        "slug": 272,
+        "pdf": "272_statement.pdf"
+      },
+      {
+        "name": "Air Drop",
+        "href": "/problem/33/",
+        "score": "100",
+        "slug": 33,
+        "pdf": "33_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2006 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Fashion Statement",
+        "href": "/problem/121/",
+        "score": "100",
+        "slug": 121,
+        "pdf": "121_statement.pdf"
+      },
+      {
+        "name": "Mouse Hunt",
+        "href": "/problem/90/",
+        "score": "100",
+        "slug": 90,
+        "pdf": "90_statement.pdf"
+      },
+      {
+        "name": "Psychological Jujitsu",
+        "href": "/problem/24/",
+        "score": "100",
+        "slug": 24,
+        "pdf": "24_statement.pdf"
+      },
+      {
+        "name": "Atlantis: The Beginning",
+        "href": "/problem/221/",
+        "score": "100",
+        "slug": 221,
+        "pdf": "221_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2006 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Ants",
+        "href": "/problem/74/",
+        "score": "100",
+        "slug": 74,
+        "pdf": "74_statement.pdf"
+      },
+      {
+        "name": "Spies V: Voices in the Dark",
+        "href": "/problem/304/",
+        "score": "100",
+        "slug": 304,
+        "pdf": "304_statement.pdf"
+      },
+      {
+        "name": "Atlantis: The Beginning",
+        "href": "/problem/221/",
+        "score": "100",
+        "slug": 221,
+        "pdf": "221_statement.pdf"
+      },
+      {
+        "name": "Election",
+        "href": "/problem/278/",
+        "score": "100",
+        "slug": 278,
+        "pdf": "278_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2005 (Intermediate)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Cute Numbers",
+        "href": "/problem/175/",
+        "score": "100",
+        "slug": 175,
+        "pdf": "175_statement.pdf"
+      },
+      {
+        "name": "Curry",
+        "href": "/problem/99/",
+        "score": "100",
+        "slug": 99,
+        "pdf": "99_statement.pdf"
+      },
+      {
+        "name": "Landmark",
+        "href": "/problem/267/",
+        "score": "100",
+        "slug": 267,
+        "pdf": "267_statement.pdf"
+      },
+      {
+        "name": "Sculpture",
+        "href": "/problem/294/",
+        "score": "100",
+        "slug": 294,
+        "pdf": "294_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO 2005 (Senior)",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Curry",
+        "href": "/problem/99/",
+        "score": "100",
+        "slug": 99,
+        "pdf": "99_statement.pdf"
+      },
+      {
+        "name": "Chimpanzee",
+        "href": "/problem/98/",
+        "score": "100",
+        "slug": 98,
+        "pdf": "98_statement.pdf"
+      },
+      {
+        "name": "Sculpture",
+        "href": "/problem/294/",
+        "score": "100",
+        "slug": 294,
+        "pdf": "294_statement.pdf"
+      },
+      {
+        "name": "Jigsaw",
+        "href": "/problem/67/",
+        "score": "100",
+        "slug": 67,
+        "pdf": "67_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIO Invitational 2026",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Emptying Vaults",
+        "href": "/problem/1759/",
+        "score": "100",
+        "slug": 1759,
+        "pdf": "1759_statement.pdf"
+      },
+      {
+        "name": "Conformity",
+        "href": "/problem/1762/",
+        "score": "100",
+        "slug": 1762,
+        "pdf": "1762_statement.pdf"
+      },
+      {
+        "name": "Outbreak",
+        "href": "/problem/1760/",
+        "score": "100",
+        "slug": 1760,
+        "pdf": "1760_statement.pdf"
+      },
+      {
+        "name": "Human LCD II",
+        "href": "/problem/1761/",
+        "score": "100",
+        "slug": 1761,
+        "pdf": "1761_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Alpha Contest 2024",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Breaking Bars",
+        "href": "/problem/1373/",
+        "score": "100",
+        "slug": 1373,
+        "pdf": "1373_statement.pdf"
+      },
+      {
+        "name": "Winter II",
+        "href": "/problem/1376/",
+        "score": "100",
+        "slug": 1376,
+        "pdf": "1376_statement.pdf"
+      },
+      {
+        "name": "Mixing Madness",
+        "href": "/problem/1374/",
+        "score": "100",
+        "slug": 1374,
+        "pdf": "1374_statement.pdf"
+      },
+      {
+        "name": "Jealousy II",
+        "href": "/problem/1375/",
+        "score": "100",
+        "slug": 1375,
+        "pdf": "1375_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Alpha Contest 2023",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Chocolate Bar",
+        "href": "/problem/1222/",
+        "score": "100",
+        "slug": 1222,
+        "pdf": "1222_statement.pdf"
+      },
+      {
+        "name": "Ecofriendly Trip",
+        "href": "/problem/1216/",
+        "score": "100",
+        "slug": 1216,
+        "pdf": "1216_statement.pdf"
+      },
+      {
+        "name": "Sewers",
+        "href": "/problem/1215/",
+        "score": "100",
+        "slug": 1215,
+        "pdf": "1215_statement.pdf"
+      },
+      {
+        "name": "Pearls",
+        "href": "/problem/1223/",
+        "score": "100",
+        "slug": 1223,
+        "pdf": "1223_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Alpha Contest 2022",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Ramp",
+        "href": "/problem/1147/",
+        "score": "100",
+        "slug": 1147,
+        "pdf": "1147_statement.pdf"
+      },
+      {
+        "name": "Alternating Jumps",
+        "href": "/problem/1141/",
+        "score": "100",
+        "slug": 1141,
+        "pdf": "1141_statement.pdf"
+      },
+      {
+        "name": "Hippo Marshes",
+        "href": "/problem/1143/",
+        "score": "100",
+        "slug": 1143,
+        "pdf": "1143_statement.pdf"
+      },
+      {
+        "name": "Fair Meetings",
+        "href": "/problem/1146/",
+        "score": "100",
+        "slug": 1146,
+        "pdf": "1146_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2025",
+    "score": "385 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Buildings",
+        "href": "/problem/1532/",
+        "score": "100",
+        "slug": 1532,
+        "pdf": "1532_statement.pdf"
+      },
+      {
+        "name": "Retail Empire",
+        "href": "/problem/1535/",
+        "score": "100",
+        "slug": 1535,
+        "pdf": "1535_statement.pdf"
+      },
+      {
+        "name": "Amazing Game II",
+        "href": "/problem/1534/",
+        "score": "100",
+        "slug": 1534,
+        "pdf": "1534_statement.pdf"
+      },
+      {
+        "name": "Kth Number",
+        "href": "/problem/1533/",
+        "score": "85.00",
+        "slug": 1533,
+        "pdf": "1533_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2024",
+    "score": "200 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Speed Friending",
+        "href": "/problem/1381/",
+        "score": "100",
+        "slug": 1381,
+        "pdf": "1381_statement.pdf"
+      },
+      {
+        "name": "Overcycle",
+        "href": "/problem/1383/",
+        "score": "100",
+        "slug": 1383,
+        "pdf": "1383_statement.pdf"
+      },
+      {
+        "name": "Curator Catastrophe",
+        "href": "/problem/1382/",
+        "score": "",
+        "slug": 1382,
+        "pdf": "1382_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2023",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Sculpture III",
+        "href": "/problem/1219/",
+        "score": "100",
+        "slug": 1219,
+        "pdf": "1219_statement.pdf"
+      },
+      {
+        "name": "Electrical Fault",
+        "href": "/problem/1224/",
+        "score": "100",
+        "slug": 1224,
+        "pdf": "1224_statement.pdf"
+      },
+      {
+        "name": "Pinnacle",
+        "href": "/problem/1221/",
+        "score": "100",
+        "slug": 1221,
+        "pdf": "1221_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2022",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Winter",
+        "href": "/problem/1138/",
+        "score": "100",
+        "slug": 1138,
+        "pdf": "1138_statement.pdf"
+      },
+      {
+        "name": "Lazy Hike",
+        "href": "/problem/1140/",
+        "score": "100",
+        "slug": 1140,
+        "pdf": "1140_statement.pdf"
+      },
+      {
+        "name": "MAKE SQUARE",
+        "href": "/problem/1139/",
+        "score": "100",
+        "slug": 1139,
+        "pdf": "1139_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2021",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Maddy's Party",
+        "href": "/problem/382/",
+        "score": "100",
+        "slug": 382,
+        "pdf": "382_statement.pdf"
+      },
+      {
+        "name": "Darkcycle",
+        "href": "/problem/386/",
+        "score": "100",
+        "slug": 386,
+        "pdf": "386_statement.pdf"
+      },
+      {
+        "name": "Collision Free Swarming",
+        "href": "/problem/388/",
+        "score": "100",
+        "slug": 388,
+        "pdf": "388_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2015",
+    "score": "200 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Friendly",
+        "href": "/problem/219/",
+        "score": "100",
+        "slug": 219,
+        "pdf": "219_statement.pdf"
+      },
+      {
+        "name": "Going Home",
+        "href": "/problem/118/",
+        "score": "100",
+        "slug": 118,
+        "pdf": "118_statement.pdf"
+      },
+      {
+        "name": "Riding Jetstreams",
+        "href": "/problem/81/",
+        "score": "",
+        "slug": 81,
+        "pdf": "81_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2014",
+    "score": "230 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "The Treeless Trees",
+        "href": "/problem/108/",
+        "score": "100",
+        "slug": 108,
+        "pdf": "108_statement.pdf"
+      },
+      {
+        "name": "Art, Key, Texture",
+        "href": "/problem/249/",
+        "score": "100",
+        "slug": 249,
+        "pdf": "249_statement.pdf"
+      },
+      {
+        "name": "Memes",
+        "href": "/problem/136/",
+        "score": "30",
+        "slug": 136,
+        "pdf": "136_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2013",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Flatman's Tower",
+        "href": "/problem/259/",
+        "score": "100",
+        "slug": 259,
+        "pdf": "259_statement.pdf"
+      },
+      {
+        "name": "Flight Planning II",
+        "href": "/problem/277/",
+        "score": "100",
+        "slug": 277,
+        "pdf": "277_statement.pdf"
+      },
+      {
+        "name": "Vitamin D",
+        "href": "/problem/312/",
+        "score": "100",
+        "slug": 312,
+        "pdf": "312_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2012",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Time Warp",
+        "href": "/problem/95/",
+        "score": "100",
+        "slug": 95,
+        "pdf": "95_statement.pdf"
+      },
+      {
+        "name": "Hopscootch",
+        "href": "/problem/84/",
+        "score": "100",
+        "slug": 84,
+        "pdf": "84_statement.pdf"
+      },
+      {
+        "name": "Negotiations",
+        "href": "/problem/170/",
+        "score": "100",
+        "slug": 170,
+        "pdf": "170_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2011",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "World Bus Driving Championships",
+        "href": "/problem/182/",
+        "score": "100",
+        "slug": 182,
+        "pdf": "182_statement.pdf"
+      },
+      {
+        "name": "Kiwileaks",
+        "href": "/problem/248/",
+        "score": "100",
+        "slug": 248,
+        "pdf": "248_statement.pdf"
+      },
+      {
+        "name": "The Terrifying Canary-Bird",
+        "href": "/problem/1/",
+        "score": "100",
+        "slug": 1,
+        "pdf": "1_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2010",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Nomnomnomnom: Can Has Dessert?",
+        "href": "/problem/58/",
+        "score": "100",
+        "slug": 58,
+        "pdf": "58_statement.pdf"
+      },
+      {
+        "name": "Clam Oil",
+        "href": "/problem/269/",
+        "score": "100",
+        "slug": 269,
+        "pdf": "269_statement.pdf"
+      },
+      {
+        "name": "Budgie Shots",
+        "href": "/problem/188/",
+        "score": "100",
+        "slug": 188,
+        "pdf": "188_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2009",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Space Invaders",
+        "href": "/problem/171/",
+        "score": "100",
+        "slug": 171,
+        "pdf": "171_statement.pdf"
+      },
+      {
+        "name": "IOI Team Selection",
+        "href": "/problem/102/",
+        "score": "100",
+        "slug": 102,
+        "pdf": "102_statement.pdf"
+      },
+      {
+        "name": "Frogs",
+        "href": "/problem/52/",
+        "score": "100",
+        "slug": 52,
+        "pdf": "52_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2008",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Diva III: A Note Gone Sour",
+        "href": "/problem/144/",
+        "score": "100",
+        "slug": 144,
+        "pdf": "144_statement.pdf"
+      },
+      {
+        "name": "Sunday Drive",
+        "href": "/problem/163/",
+        "score": "100",
+        "slug": 163,
+        "pdf": "163_statement.pdf"
+      },
+      {
+        "name": "Train Network",
+        "href": "/problem/78/",
+        "score": "100",
+        "slug": 78,
+        "pdf": "78_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2007",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Snurgle Holders",
+        "href": "/problem/119/",
+        "score": "100",
+        "slug": 119,
+        "pdf": "119_statement.pdf"
+      },
+      {
+        "name": "Cats III: Off with their heads",
+        "href": "/problem/284/",
+        "score": "100",
+        "slug": 284,
+        "pdf": "284_statement.pdf"
+      },
+      {
+        "name": "Trains",
+        "href": "/problem/306/",
+        "score": "100",
+        "slug": 306,
+        "pdf": "306_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2006",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Spies IV: The Case of the Missing Subtitle",
+        "href": "/problem/200/",
+        "score": "100",
+        "slug": 200,
+        "pdf": "200_statement.pdf"
+      },
+      {
+        "name": "Pipes",
+        "href": "/problem/276/",
+        "score": "100",
+        "slug": 276,
+        "pdf": "276_statement.pdf"
+      },
+      {
+        "name": "Hard Drive",
+        "href": "/problem/36/",
+        "score": "100",
+        "slug": 36,
+        "pdf": "36_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "ACIO 2025",
+    "score": "127 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "IOI Team Announcement",
+        "href": "/problem/1614/",
+        "score": "100",
+        "slug": 1614,
+        "pdf": "1614_statement.pdf"
+      },
+      {
+        "name": "Houses",
+        "href": "/problem/1613/",
+        "score": "11",
+        "slug": 1613,
+        "pdf": "1613_statement.pdf"
+      },
+      {
+        "name": "Treerayser",
+        "href": "/problem/1615/",
+        "score": "16",
+        "slug": 1615,
+        "pdf": "1615_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2026",
+    "score": "125 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "BreadCrumbs",
+        "href": "/problem/1663/",
+        "score": "100",
+        "slug": 1663,
+        "pdf": "1663_statement.pdf"
+      },
+      {
+        "name": "Hedge Maze III",
+        "href": "/problem/1665/",
+        "score": "",
+        "slug": 1665,
+        "pdf": "1665_statement.pdf"
+      },
+      {
+        "name": "Perfection",
+        "href": "/problem/1664/",
+        "score": "25",
+        "slug": 1664,
+        "pdf": "1664_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2025",
+    "score": "99 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Arrayser",
+        "href": "/problem/1538/",
+        "score": "99.70",
+        "slug": 1538,
+        "pdf": "1538_statement.pdf"
+      },
+      {
+        "name": "Flooding",
+        "href": "/problem/1536/",
+        "score": "",
+        "slug": 1536,
+        "pdf": "1536_statement.pdf"
+      },
+      {
+        "name": "Tree Dash",
+        "href": "/problem/1537/",
+        "score": "",
+        "slug": 1537,
+        "pdf": "1537_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2024",
+    "score": "79 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Beacons",
+        "href": "/problem/1394/",
+        "score": "79",
+        "slug": 1394,
+        "pdf": "1394_statement.pdf"
+      },
+      {
+        "name": "Maximum Matrix",
+        "href": "/problem/1393/",
+        "score": "",
+        "slug": 1393,
+        "pdf": "1393_statement.pdf"
+      },
+      {
+        "name": "Hedge Maze II",
+        "href": "/problem/1392/",
+        "score": "",
+        "slug": 1392,
+        "pdf": "1392_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2023",
+    "score": "100 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Bifrost",
+        "href": "/problem/1220/",
+        "score": "",
+        "slug": 1220,
+        "pdf": "1220_statement.pdf"
+      },
+      {
+        "name": "Bongi",
+        "href": "/problem/1218/",
+        "score": "100",
+        "slug": 1218,
+        "pdf": "1218_statement.pdf"
+      },
+      {
+        "name": "Hedge Maze",
+        "href": "/problem/1217/",
+        "score": "",
+        "slug": 1217,
+        "pdf": "1217_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2022",
+    "score": "100 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Audition",
+        "href": "/problem/1145/",
+        "score": "100",
+        "slug": 1145,
+        "pdf": "1145_statement.pdf"
+      },
+      {
+        "name": "Koh-Lanta",
+        "href": "/problem/1144/",
+        "score": "",
+        "slug": 1144,
+        "pdf": "1144_statement.pdf"
+      },
+      {
+        "name": "Crop Circles",
+        "href": "/problem/1142/",
+        "score": "",
+        "slug": 1142,
+        "pdf": "1142_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2021",
+    "score": "200 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Telefrogs",
+        "href": "/problem/1061/",
+        "score": "100",
+        "slug": 1061,
+        "pdf": "1061_statement.pdf"
+      },
+      {
+        "name": "River II",
+        "href": "/problem/1059/",
+        "score": "100",
+        "slug": 1059,
+        "pdf": "1059_statement.pdf"
+      },
+      {
+        "name": "Lucky Symbols",
+        "href": "/problem/1062/",
+        "score": "",
+        "slug": 1062,
+        "pdf": "1062_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2020",
+    "score": "100 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Footwork",
+        "href": "/problem/80/",
+        "score": "",
+        "slug": 80,
+        "pdf": "80_statement.pdf"
+      },
+      {
+        "name": "Loss of Balance",
+        "href": "/problem/213/",
+        "score": "",
+        "slug": 213,
+        "pdf": "213_statement.pdf"
+      },
+      {
+        "name": "Emergency Reinforcement",
+        "href": "/problem/2/",
+        "score": "100",
+        "slug": 2,
+        "pdf": "2_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2019",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Papa and Baby Frog",
+        "href": "/problem/152/",
+        "score": "100",
+        "slug": 152,
+        "pdf": "152_statement.pdf"
+      },
+      {
+        "name": "Coloured Walkway",
+        "href": "/problem/38/",
+        "score": "100",
+        "slug": 38,
+        "pdf": "38_statement.pdf"
+      },
+      {
+        "name": "Nav",
+        "href": "/problem/138/",
+        "score": "100",
+        "slug": 138,
+        "pdf": "138_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2018",
+    "score": "195 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Shadow Architecture",
+        "href": "/problem/87/",
+        "score": "100",
+        "slug": 87,
+        "pdf": "87_statement.pdf"
+      },
+      {
+        "name": "Greed",
+        "href": "/problem/159/",
+        "score": "",
+        "slug": 159,
+        "pdf": "159_statement.pdf"
+      },
+      {
+        "name": "Balancing Sculptures",
+        "href": "/problem/1467/",
+        "score": "95.79",
+        "slug": 1467,
+        "pdf": "1467_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2017",
+    "score": "100 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Pair Programming",
+        "href": "/problem/280/",
+        "score": "",
+        "slug": 280,
+        "pdf": "280_statement.pdf"
+      },
+      {
+        "name": "Pyramid Cake",
+        "href": "/problem/51/",
+        "score": "100",
+        "slug": 51,
+        "pdf": "51_statement.pdf"
+      },
+      {
+        "name": "Optimal Delivery",
+        "href": "/problem/198/",
+        "score": "",
+        "slug": 198,
+        "pdf": "198_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2016",
+    "score": "290 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Hooliganism",
+        "href": "/problem/105/",
+        "score": "100",
+        "slug": 105,
+        "pdf": "105_statement.pdf"
+      },
+      {
+        "name": "No Ball",
+        "href": "/problem/207/",
+        "score": "100",
+        "slug": 207,
+        "pdf": "207_statement.pdf"
+      },
+      {
+        "name": "Beacons",
+        "href": "/problem/1468/",
+        "score": "90.06",
+        "slug": 1468,
+        "pdf": "1468_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2015",
+    "score": "220 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Pam-can Retires",
+        "href": "/problem/231/",
+        "score": "100",
+        "slug": 231,
+        "pdf": "231_statement.pdf"
+      },
+      {
+        "name": "The Nightlight",
+        "href": "/problem/317/",
+        "score": "20",
+        "slug": 317,
+        "pdf": "317_statement.pdf"
+      },
+      {
+        "name": "Frequent Flyer",
+        "href": "/problem/323/",
+        "score": "100",
+        "slug": 323,
+        "pdf": "323_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2014",
+    "score": "100 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Network System Administration",
+        "href": "/problem/125/",
+        "score": "100",
+        "slug": 125,
+        "pdf": "125_statement.pdf"
+      },
+      {
+        "name": "Connect",
+        "href": "/problem/290/",
+        "score": "",
+        "slug": 290,
+        "pdf": "290_statement.pdf"
+      },
+      {
+        "name": "Super Maria II: Another Castle",
+        "href": "/problem/120/",
+        "score": "",
+        "slug": 120,
+        "pdf": "120_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2013",
+    "score": "100 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Algo-Fu",
+        "href": "/problem/93/",
+        "score": "100",
+        "slug": 93,
+        "pdf": "93_statement.pdf"
+      },
+      {
+        "name": "Super Maria",
+        "href": "/problem/291/",
+        "score": "",
+        "slug": 291,
+        "pdf": "291_statement.pdf"
+      },
+      {
+        "name": "Torusia",
+        "href": "/problem/155/",
+        "score": "",
+        "slug": 155,
+        "pdf": "155_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2012",
+    "score": "200 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Master Chef",
+        "href": "/problem/316/",
+        "score": "100",
+        "slug": 316,
+        "pdf": "316_statement.pdf"
+      },
+      {
+        "name": "Happy Feet",
+        "href": "/problem/157/",
+        "score": "100",
+        "slug": 157,
+        "pdf": "157_statement.pdf"
+      },
+      {
+        "name": "Blackout",
+        "href": "/problem/77/",
+        "score": "0",
+        "slug": 77,
+        "pdf": "77_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2011",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Bookshelf",
+        "href": "/problem/292/",
+        "score": "100",
+        "slug": 292,
+        "pdf": "292_statement.pdf"
+      },
+      {
+        "name": "House of a Thousand Blades",
+        "href": "/problem/305/",
+        "score": "100",
+        "slug": 305,
+        "pdf": "305_statement.pdf"
+      },
+      {
+        "name": "Life",
+        "href": "/problem/71/",
+        "score": "100",
+        "slug": 71,
+        "pdf": "71_statement.pdf"
+      },
+      {
+        "name": "The Virus",
+        "href": "/problem/189/",
+        "score": "100",
+        "slug": 189,
+        "pdf": "189_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2010",
+    "score": "300 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "The FARIO Incident",
+        "href": "/problem/151/",
+        "score": "100",
+        "slug": 151,
+        "pdf": "151_statement.pdf"
+      },
+      {
+        "name": "ABC",
+        "href": "/problem/116/",
+        "score": "100",
+        "slug": 116,
+        "pdf": "116_statement.pdf"
+      },
+      {
+        "name": "Dating Site IT",
+        "href": "/problem/229/",
+        "score": "100",
+        "slug": 229,
+        "pdf": "229_statement.pdf"
+      },
+      {
+        "name": "Human LCD",
+        "href": "/problem/313/",
+        "score": "0",
+        "slug": 313,
+        "pdf": "313_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2009",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Bookshop",
+        "href": "/problem/169/",
+        "score": "100",
+        "slug": 169,
+        "pdf": "169_statement.pdf"
+      },
+      {
+        "name": "Toy Factory",
+        "href": "/problem/218/",
+        "score": "100",
+        "slug": 218,
+        "pdf": "218_statement.pdf"
+      },
+      {
+        "name": "Memories",
+        "href": "/problem/31/",
+        "score": "100",
+        "slug": 31,
+        "pdf": "31_statement.pdf"
+      },
+      {
+        "name": "Fragrance",
+        "href": "/problem/282/",
+        "score": "100",
+        "slug": 282,
+        "pdf": "282_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2008",
+    "score": "300 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Graffiti",
+        "href": "/problem/302/",
+        "score": "100",
+        "slug": 302,
+        "pdf": "302_statement.pdf"
+      },
+      {
+        "name": "Sledges",
+        "href": "/problem/232/",
+        "score": "",
+        "slug": 232,
+        "pdf": "232_statement.pdf"
+      },
+      {
+        "name": "Rock Climbing",
+        "href": "/problem/287/",
+        "score": "100",
+        "slug": 287,
+        "pdf": "287_statement.pdf"
+      },
+      {
+        "name": "Leaf Blower",
+        "href": "/problem/73/",
+        "score": "100",
+        "slug": 73,
+        "pdf": "73_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2007",
+    "score": "300 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Rescue Robot",
+        "href": "/problem/46/",
+        "score": "100",
+        "slug": 46,
+        "pdf": "46_statement.pdf"
+      },
+      {
+        "name": "Secret chamber of the Giza pyramid",
+        "href": "/problem/293/",
+        "score": "",
+        "slug": 293,
+        "pdf": "293_statement.pdf"
+      },
+      {
+        "name": "Architecture",
+        "href": "/problem/76/",
+        "score": "100",
+        "slug": 76,
+        "pdf": "76_statement.pdf"
+      },
+      {
+        "name": "Global Warming",
+        "href": "/problem/9/",
+        "score": "100",
+        "slug": 9,
+        "pdf": "9_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2006",
+    "score": "300 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Guards",
+        "href": "/problem/227/",
+        "score": "100",
+        "slug": 227,
+        "pdf": "227_statement.pdf"
+      },
+      {
+        "name": "Escape from Civilisation",
+        "href": "/problem/206/",
+        "score": "100",
+        "slug": 206,
+        "pdf": "206_statement.pdf"
+      },
+      {
+        "name": "Belts",
+        "href": "/problem/275/",
+        "score": "100",
+        "slug": 275,
+        "pdf": "275_statement.pdf"
+      },
+      {
+        "name": "Lucky Wheels of Doom",
+        "href": "/problem/235/",
+        "score": "0",
+        "slug": 235,
+        "pdf": "235_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2005",
+    "score": "200 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Mobile Construction Set",
+        "href": "/problem/19/",
+        "score": "100",
+        "slug": 19,
+        "pdf": "19_statement.pdf"
+      },
+      {
+        "name": "Monkey Tour",
+        "href": "/problem/35/",
+        "score": "100",
+        "slug": 35,
+        "pdf": "35_statement.pdf"
+      },
+      {
+        "name": "River",
+        "href": "/problem/208/",
+        "score": "",
+        "slug": 208,
+        "pdf": "208_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "FARIO 2004",
+    "score": "200 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Stargazing",
+        "href": "/problem/148/",
+        "score": "100",
+        "slug": 148,
+        "pdf": "148_statement.pdf"
+      },
+      {
+        "name": "Chariot Race",
+        "href": "/problem/123/",
+        "score": "100",
+        "slug": 123,
+        "pdf": "123_statement.pdf"
+      },
+      {
+        "name": "Blue",
+        "href": "/problem/264/",
+        "score": "",
+        "slug": 264,
+        "pdf": "264_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Selection Exam 2004, Day 1",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Clocks",
+        "href": "/problem/224/",
+        "score": "100",
+        "slug": 224,
+        "pdf": "224_statement.pdf"
+      },
+      {
+        "name": "Jogging",
+        "href": "/problem/110/",
+        "score": "100",
+        "slug": 110,
+        "pdf": "110_statement.pdf"
+      },
+      {
+        "name": "Reactor",
+        "href": "/problem/65/",
+        "score": "100",
+        "slug": 65,
+        "pdf": "65_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Selection Exam 2003, Day 1",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Conveyor Belts",
+        "href": "/problem/167/",
+        "score": "100",
+        "slug": 167,
+        "pdf": "167_statement.pdf"
+      },
+      {
+        "name": "Lab Session",
+        "href": "/problem/176/",
+        "score": "100",
+        "slug": 176,
+        "pdf": "176_statement.pdf"
+      },
+      {
+        "name": "Conga Line",
+        "href": "/problem/281/",
+        "score": "100",
+        "slug": 281,
+        "pdf": "281_statement.pdf"
+      },
+      {
+        "name": "Monsters",
+        "href": "/problem/86/",
+        "score": "100",
+        "slug": 86,
+        "pdf": "86_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Selection Exam 2003, Day 2",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Taxis",
+        "href": "/problem/88/",
+        "score": "100",
+        "slug": 88,
+        "pdf": "88_statement.pdf"
+      },
+      {
+        "name": "Chocolate II",
+        "href": "/problem/260/",
+        "score": "100",
+        "slug": 260,
+        "pdf": "260_statement.pdf"
+      },
+      {
+        "name": "Social Engineering",
+        "href": "/problem/145/",
+        "score": "100",
+        "slug": 145,
+        "pdf": "145_statement.pdf"
+      },
+      {
+        "name": "Pancakes II",
+        "href": "/problem/79/",
+        "score": "100",
+        "slug": 79,
+        "pdf": "79_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Selection Exam 1999",
+    "score": "400 / 400",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Powers of Two",
+        "href": "/problem/179/",
+        "score": "100",
+        "slug": 179,
+        "pdf": "179_statement.pdf"
+      },
+      {
+        "name": "Monogrammed Serviettes",
+        "href": "/problem/94/",
+        "score": "100",
+        "slug": 94,
+        "pdf": "94_statement.pdf"
+      },
+      {
+        "name": "Night Walk",
+        "href": "/problem/103/",
+        "score": "100",
+        "slug": 103,
+        "pdf": "103_statement.pdf"
+      },
+      {
+        "name": "Measuring Jugs",
+        "href": "/problem/196/",
+        "score": "100",
+        "slug": 196,
+        "pdf": "196_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Graph Theory - Depth First Search (Challenge)",
+    "score": "200 / 200",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "King Arthur II",
+        "href": "/problem/117/",
+        "score": "100",
+        "slug": 117,
+        "pdf": "117_statement.pdf"
+      },
+      {
+        "name": "Carmen Sanfrancisco",
+        "href": "/problem/301/",
+        "score": "100",
+        "slug": 301,
+        "pdf": "301_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Sorted Stacks",
+    "score": "300 / 300",
+    "source": "personal_hub",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Next Higher Building",
+        "href": "/problem/1330/",
+        "score": "100",
+        "slug": 1330,
+        "pdf": "1330_statement.pdf"
+      },
+      {
+        "name": "Showmatch",
+        "href": "/problem/1199/",
+        "score": "100",
+        "slug": 1199,
+        "pdf": "1199_statement.pdf"
+      },
+      {
+        "name": "Largest Rectangle in a Histogram",
+        "href": "/problem/1201/",
+        "score": "100",
+        "slug": 1201,
+        "pdf": "1201_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "C++ Practice",
+    "score": "",
+    "source": "custom_sets",
+    "is_custom": true,
+    "problems": [
+      {
+        "name": "Addition (C++ Only)",
+        "href": "/problem/1309/",
+        "score": "",
+        "slug": 1309,
+        "pdf": "1309_statement.pdf"
+      },
+      {
+        "name": "Sitting or Standing (C++ Only)",
+        "href": "/problem/1308/",
+        "score": "",
+        "slug": 1308,
+        "pdf": "1308_statement.pdf"
+      },
+      {
+        "name": "Counting to Infinity (C++ Only)",
+        "href": "/problem/1307/",
+        "score": "",
+        "slug": 1307,
+        "pdf": "1307_statement.pdf"
+      },
+      {
+        "name": "Triple Hunting (C++ Only)",
+        "href": "/problem/1306/",
+        "score": "",
+        "slug": 1306,
+        "pdf": "1306_statement.pdf"
+      },
+      {
+        "name": "A Dish Best Served Cold (C++ Only)",
+        "href": "/problem/1310/",
+        "score": "",
+        "slug": 1310,
+        "pdf": "1310_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Implementation Problems",
+    "score": "",
+    "source": "custom_sets",
+    "is_custom": true,
+    "problems": [
+      {
+        "name": "Bernard's Magic Needles",
+        "href": "/problem/1106/",
+        "score": "",
+        "slug": 1106,
+        "pdf": "1106_statement.pdf"
+      },
+      {
+        "name": "A Not So Simple Sort",
+        "href": "/problem/1105/",
+        "score": "",
+        "slug": 1105,
+        "pdf": "1105_statement.pdf"
+      },
+      {
+        "name": "Pie a la Mode",
+        "href": "/problem/1111/",
+        "score": "",
+        "slug": 1111,
+        "pdf": "1111_statement.pdf"
+      },
+      {
+        "name": "Stacks",
+        "href": "/problem/745/",
+        "score": "",
+        "slug": 745,
+        "pdf": "745_statement.pdf"
+      },
+      {
+        "name": "Queues",
+        "href": "/problem/752/",
+        "score": "",
+        "slug": 752,
+        "pdf": "752_statement.pdf"
+      },
+      {
+        "name": "Bracket Matching",
+        "href": "/problem/1107/",
+        "score": "",
+        "slug": 1107,
+        "pdf": "1107_statement.pdf"
+      },
+      {
+        "name": "Twin Prime Conjecture",
+        "href": "/problem/872/",
+        "score": "",
+        "slug": 872,
+        "pdf": "872_statement.pdf"
+      },
+      {
+        "name": "Pairs",
+        "href": "/problem/947/",
+        "score": "",
+        "slug": 947,
+        "pdf": "947_statement.pdf"
+      },
+      {
+        "name": "Swapsies",
+        "href": "/problem/1104/",
+        "score": "",
+        "slug": 1104,
+        "pdf": "1104_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Basic Graphs",
+    "score": "",
+    "source": "custom_sets",
+    "is_custom": true,
+    "problems": [
+      {
+        "name": "Adjacency Lists",
+        "href": "/problem/1108/",
+        "score": "",
+        "slug": 1108,
+        "pdf": "1108_statement.pdf"
+      },
+      {
+        "name": "Gossip Chains",
+        "href": "/problem/738/",
+        "score": "",
+        "slug": 738,
+        "pdf": "738_statement.pdf"
+      },
+      {
+        "name": "Quicksort",
+        "href": "/problem/659/",
+        "score": "",
+        "slug": 659,
+        "pdf": "659_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Brute Force",
+    "score": "",
+    "source": "custom_sets",
+    "is_custom": true,
+    "problems": [
+      {
+        "name": "Oddjobs",
+        "href": "/problem/951/",
+        "score": "",
+        "slug": 951,
+        "pdf": "951_statement.pdf"
+      },
+      {
+        "name": "Tiling",
+        "href": "/problem/935/",
+        "score": "",
+        "slug": 935,
+        "pdf": "935_statement.pdf"
+      },
+      {
+        "name": "King Arthur",
+        "href": "/problem/978/",
+        "score": "",
+        "slug": 978,
+        "pdf": "978_statement.pdf"
+      }
+    ]
+  },
+  {
+    "title": "2013 SoE Beta Trial Exam",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Zigging",
+        "pdf": "dec13zigging.pdf"
+      },
+      {
+        "name": "Beading",
+        "pdf": "dec13beading.pdf"
+      },
+      {
+        "name": "Catacombs and Treasure!",
+        "pdf": "dec13treasure.pdf"
+      }
+    ]
+  },
+  {
+    "title": "2020 SS Beta - Range Trees",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Mapping Neptune",
+        "pdf": "apr20neptune.pdf"
+      },
+      {
+        "name": "Super Maria Univers",
+        "pdf": "apr20maria.pdf"
+      }
+    ]
+  },
+  {
+    "title": "2020 SS Beta - Interactives",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Hats",
+        "pdf": "apr20hats.pdf"
+      },
+      {
+        "name": "Cave Illumination",
+        "pdf": "apr20cave.pdf"
+      }
+    ]
+  },
+  {
+    "title": "2020 SS Beta - Other",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Jim Thomas",
+        "pdf": "apr20jim.pdf"
+      },
+      {
+        "name": "Arranging Heaps",
+        "pdf": "apr20heaps.pdf"
+      },
+      {
+        "name": "Citizenship",
+        "pdf": "apr20citizen.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Selection Exam 2012",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Career Planning",
+        "pdf": "seln12career.pdf"
+      }
+    ]
+  },
+  {
+    "title": "2005 May Problems",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Anagrammatic Primes",
+        "pdf": "monthly05p1.pdf"
+      },
+      {
+        "name": "Packing Pentominoes",
+        "pdf": "monthly05p2.pdf"
+      },
+      {
+        "name": "Nine Clocks",
+        "pdf": "monthly05p3.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Stacks",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "RPN Calc",
+        "pdf": "precamp2.pdf"
+      }
+    ]
+  },
+  {
+    "title": "Data Structures",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Min Tree II (Updated)",
+        "pdf": "dsrangetreeupdates.pdf"
+      },
+      {
+        "name": "XOR Array",
+        "pdf": "dsfenwickxor.pdf"
+      },
+      {
+        "name": "Inversion Counting",
+        "pdf": "dsinversioncounting.pdf"
+      },
+      {
+        "name": "Range queries and updates",
+        "pdf": "dslazyupdate.pdf"
+      },
+      {
+        "name": "Store Supplies",
+        "pdf": "dssupplies.pdf"
+      },
+      {
+        "name": "Cannons",
+        "pdf": "dscannons.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2016",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Danilee Kelly Visits Greece",
+        "pdf": "aiio16greece.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIIO 2020",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Metropole",
+        "pdf": "aiio20metro.pdf"
+      },
+      {
+        "name": "L-Bots",
+        "pdf": "aiio20lbot.pdf"
+      },
+      {
+        "name": "Purview",
+        "pdf": "aiio20purview.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 1998",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Shopping Malls",
+        "pdf": "aic98p1.pdf"
+      },
+      {
+        "name": "Anagram Solver",
+        "pdf": "aic98p2.pdf"
+      },
+      {
+        "name": "Building Integers",
+        "pdf": "aic98p3.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 1999",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Hailstone Sequences",
+        "pdf": "aic99p1.pdf"
+      },
+      {
+        "name": "Hunt-a-Word",
+        "pdf": "aic99p2.pdf"
+      },
+      {
+        "name": "Cartography",
+        "pdf": "aic99p3.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 2000",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Academic Espionage",
+        "pdf": "aic00p1.pdf"
+      },
+      {
+        "name": "Keeping Secrets",
+        "pdf": "aic00p2.pdf"
+      },
+      {
+        "name": "Analysing Bach",
+        "pdf": "aic00p3.pdf"
+      },
+      {
+        "name": "Displaying Paintings",
+        "pdf": "aic00p4.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 2001",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Flowers",
+        "pdf": "aic01p1.pdf"
+      },
+      {
+        "name": "Cartography III",
+        "pdf": "aic01p2.pdf"
+      },
+      {
+        "name": "Spies",
+        "pdf": "aic01p3.pdf"
+      },
+      {
+        "name": "Mobiles",
+        "pdf": "aic01p4.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 2002",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Halloween",
+        "pdf": "aic02p1.pdf"
+      },
+      {
+        "name": "Cartography II",
+        "pdf": "aic02p2.pdf"
+      },
+      {
+        "name": "Bureaucratic Bungling",
+        "pdf": "aic02p3.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 2003",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Word Wrap",
+        "pdf": "aic03p2.pdf"
+      },
+      {
+        "name": "Stacking Numbers",
+        "pdf": "aic03p3.pdf"
+      },
+      {
+        "name": "Handwriting Recognition",
+        "pdf": "aic03p3.pdf"
+      }
+    ]
+  },
+  {
+    "title": "AIC 2004",
+    "score": "",
+    "source": "old_problems",
+    "is_custom": false,
+    "problems": [
+      {
+        "name": "Bugs",
+        "pdf": "aic04p1.pdf"
+      },
+      {
+        "name": "AFL",
+        "pdf": "aic04p2.pdf"
+      },
+      {
+        "name": "Atlantis",
+        "pdf": "aic04p3.pdf"
+      },
+      {
+        "name": "Zig-Zag Cipher",
+        "pdf": "aic04p4.pdf"
+      },
+      {
+        "name": "Bouncy Ball",
+        "pdf": "aic04p5.pdf"
+      }
+    ]
+  }
+]

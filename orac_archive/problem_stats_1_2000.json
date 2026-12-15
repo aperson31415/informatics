@@ -1,0 +1,9318 @@
+{
+  "range": {
+    "start": 1,
+    "end": 2000
+  },
+  "count": 328,
+  "problems": [
+    {
+      "slug": 1,
+      "url": "https://orac2.info/problem/1/",
+      "title": "The Terrifying Canary-Bird",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "birdin.txt",
+        "Output File": "birdout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "birdin.txt",
+          "Input File"
+        ],
+        [
+          "birdout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 2,
+      "url": "https://orac2.info/problem/2/",
+      "title": "Emergency Reinforcement",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "5 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 3,
+      "url": "https://orac2.info/problem/3/",
+      "title": "Vases",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 4,
+      "url": "https://orac2.info/problem/4/",
+      "title": "Concealed Coconut",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 6,
+      "url": "https://orac2.info/problem/6/",
+      "title": "Superphone",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 8,
+      "url": "https://orac2.info/problem/8/",
+      "title": "Carmen Sanfrancisco II: Bank Robbing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 9,
+      "url": "https://orac2.info/problem/9/",
+      "title": "Global Warming",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 10,
+      "url": "https://orac2.info/problem/10/",
+      "title": "Travelling Salesperson",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 13,
+      "url": "https://orac2.info/problem/13/",
+      "title": "Cookies",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 19,
+      "url": "https://orac2.info/problem/19/",
+      "title": "Mobile Construction Set",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 21,
+      "url": "https://orac2.info/problem/21/",
+      "title": "Chocolate Shop",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 23,
+      "url": "https://orac2.info/problem/23/",
+      "title": "Snap Dragons II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 24,
+      "url": "https://orac2.info/problem/24/",
+      "title": "Psychological Jujitsu",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 27,
+      "url": "https://orac2.info/problem/27/",
+      "title": "Ruckus League",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 31,
+      "url": "https://orac2.info/problem/31/",
+      "title": "Memories",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 33,
+      "url": "https://orac2.info/problem/33/",
+      "title": "Air Drop",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 34,
+      "url": "https://orac2.info/problem/34/",
+      "title": "Wetlands",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 35,
+      "url": "https://orac2.info/problem/35/",
+      "title": "Monkey Tour",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 36,
+      "url": "https://orac2.info/problem/36/",
+      "title": "Hard Drive",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "drivein.txt",
+        "Output File": "driveout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "drivein.txt",
+          "Input File"
+        ],
+        [
+          "driveout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 38,
+      "url": "https://orac2.info/problem/38/",
+      "title": "Coloured Walkway",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "3.0 seconds",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "3.0 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 39,
+      "url": "https://orac2.info/problem/39/",
+      "title": "Nomnomnom",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 46,
+      "url": "https://orac2.info/problem/46/",
+      "title": "Rescue Robot",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 48,
+      "url": "https://orac2.info/problem/48/",
+      "title": "Awesome Frog",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 50,
+      "url": "https://orac2.info/problem/50/",
+      "title": "Medusa's Snakes",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 51,
+      "url": "https://orac2.info/problem/51/",
+      "title": "Pyramid Cake",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 52,
+      "url": "https://orac2.info/problem/52/",
+      "title": "Frogs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "frogsin.txt",
+        "Output File": "frogsout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "frogsin.txt",
+          "Input File"
+        ],
+        [
+          "frogsout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 53,
+      "url": "https://orac2.info/problem/53/",
+      "title": "Janitor",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 56,
+      "url": "https://orac2.info/problem/56/",
+      "title": "Treasure Hunt",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 57,
+      "url": "https://orac2.info/problem/57/",
+      "title": "Oil",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 58,
+      "url": "https://orac2.info/problem/58/",
+      "title": "Nomnomnomnom: Can Has Dessert?",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "nomin.txt",
+        "Output File": "nomout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "nomin.txt",
+          "Input File"
+        ],
+        [
+          "nomout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 62,
+      "url": "https://orac2.info/problem/62/",
+      "title": "No (One) Left",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 65,
+      "url": "https://orac2.info/problem/65/",
+      "title": "Reactor",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.1 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "reactin.txt",
+        "Output File": "reactout.txt"
+      },
+      "pairs": [
+        [
+          "0.1 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "reactin.txt",
+          "Input File"
+        ],
+        [
+          "reactout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 67,
+      "url": "https://orac2.info/problem/67/",
+      "title": "Jigsaw",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 70,
+      "url": "https://orac2.info/problem/70/",
+      "title": "Safe Cracking",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 71,
+      "url": "https://orac2.info/problem/71/",
+      "title": "Life",
+      "user_score": "100",
+      "stats": {},
+      "pairs": [],
+      "languages": []
+    },
+    {
+      "slug": 72,
+      "url": "https://orac2.info/problem/72/",
+      "title": "Chimera",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 73,
+      "url": "https://orac2.info/problem/73/",
+      "title": "Leaf Blower",
+      "user_score": "100",
+      "stats": {
+        "Output File": "leaf.#.out"
+      },
+      "pairs": [
+        [
+          "leaf.#.out",
+          "Output File"
+        ]
+      ],
+      "languages": []
+    },
+    {
+      "slug": 74,
+      "url": "https://orac2.info/problem/74/",
+      "title": "Ants",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 75,
+      "url": "https://orac2.info/problem/75/",
+      "title": "Probe",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 76,
+      "url": "https://orac2.info/problem/76/",
+      "title": "Architecture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 77,
+      "url": "https://orac2.info/problem/77/",
+      "title": "Blackout",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 78,
+      "url": "https://orac2.info/problem/78/",
+      "title": "Train Network",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "trainin.txt",
+        "Output File": "trainout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "trainin.txt",
+          "Input File"
+        ],
+        [
+          "trainout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 79,
+      "url": "https://orac2.info/problem/79/",
+      "title": "Pancakes II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.33333333333333 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "panin.txt",
+        "Output File": "panout.txt"
+      },
+      "pairs": [
+        [
+          "0.33333333333333 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "panin.txt",
+          "Input File"
+        ],
+        [
+          "panout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 80,
+      "url": "https://orac2.info/problem/80/",
+      "title": "Footwork",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 81,
+      "url": "https://orac2.info/problem/81/",
+      "title": "Riding Jetstreams",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 84,
+      "url": "https://orac2.info/problem/84/",
+      "title": "Hopscootch",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 86,
+      "url": "https://orac2.info/problem/86/",
+      "title": "Monsters",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.25 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "monsterin.txt",
+        "Output File": "monsterout.txt"
+      },
+      "pairs": [
+        [
+          "0.25 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "monsterin.txt",
+          "Input File"
+        ],
+        [
+          "monsterout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 87,
+      "url": "https://orac2.info/problem/87/",
+      "title": "Shadow Architecture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 88,
+      "url": "https://orac2.info/problem/88/",
+      "title": "Taxis",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.2 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "taxiin.txt",
+        "Output File": "taxiout.txt"
+      },
+      "pairs": [
+        [
+          "0.2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "taxiin.txt",
+          "Input File"
+        ],
+        [
+          "taxiout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 90,
+      "url": "https://orac2.info/problem/90/",
+      "title": "Mouse Hunt",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 93,
+      "url": "https://orac2.info/problem/93/",
+      "title": "Algo-Fu",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 94,
+      "url": "https://orac2.info/problem/94/",
+      "title": "Monogrammed Serviettes",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "servin.txt",
+        "Output File": "servout.txt"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "servin.txt",
+          "Input File"
+        ],
+        [
+          "servout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 95,
+      "url": "https://orac2.info/problem/95/",
+      "title": "Time Warp",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 98,
+      "url": "https://orac2.info/problem/98/",
+      "title": "Chimpanzee",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 99,
+      "url": "https://orac2.info/problem/99/",
+      "title": "Curry",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 101,
+      "url": "https://orac2.info/problem/101/",
+      "title": "Balancing Aeroplanes II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 102,
+      "url": "https://orac2.info/problem/102/",
+      "title": "IOI Team Selection",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "teamin.txt",
+        "Output File": "teamout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "teamin.txt",
+          "Input File"
+        ],
+        [
+          "teamout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 103,
+      "url": "https://orac2.info/problem/103/",
+      "title": "Night Walk",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.167 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "nightin.txt",
+        "Output File": "nightout.txt"
+      },
+      "pairs": [
+        [
+          "0.167 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "nightin.txt",
+          "Input File"
+        ],
+        [
+          "nightout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 104,
+      "url": "https://orac2.info/problem/104/",
+      "title": "Mansion",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 105,
+      "url": "https://orac2.info/problem/105/",
+      "title": "Hooliganism",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 106,
+      "url": "https://orac2.info/problem/106/",
+      "title": "Evading Capture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 107,
+      "url": "https://orac2.info/problem/107/",
+      "title": "Choreography",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 108,
+      "url": "https://orac2.info/problem/108/",
+      "title": "The Treeless Trees",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 110,
+      "url": "https://orac2.info/problem/110/",
+      "title": "Jogging",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.25 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "jogin.txt",
+        "Output File": "jogout.txt"
+      },
+      "pairs": [
+        [
+          "0.25 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "jogin.txt",
+          "Input File"
+        ],
+        [
+          "jogout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 112,
+      "url": "https://orac2.info/problem/112/",
+      "title": "RPS",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 116,
+      "url": "https://orac2.info/problem/116/",
+      "title": "ABC",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "4 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "4 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 117,
+      "url": "https://orac2.info/problem/117/",
+      "title": "King Arthur II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 118,
+      "url": "https://orac2.info/problem/118/",
+      "title": "Going Home",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 119,
+      "url": "https://orac2.info/problem/119/",
+      "title": "Snurgle Holders",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "snurgle.in",
+        "Output File": "snurgle.out"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "snurgle.in",
+          "Input File"
+        ],
+        [
+          "snurgle.out",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 120,
+      "url": "https://orac2.info/problem/120/",
+      "title": "Super Maria II: Another Castle",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 121,
+      "url": "https://orac2.info/problem/121/",
+      "title": "Fashion Statement",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 122,
+      "url": "https://orac2.info/problem/122/",
+      "title": "Snake Charmer",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 123,
+      "url": "https://orac2.info/problem/123/",
+      "title": "Chariot Race",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 125,
+      "url": "https://orac2.info/problem/125/",
+      "title": "Network System Administration",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 130,
+      "url": "https://orac2.info/problem/130/",
+      "title": "Detective",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 131,
+      "url": "https://orac2.info/problem/131/",
+      "title": "Wormhole",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 136,
+      "url": "https://orac2.info/problem/136/",
+      "title": "Memes",
+      "user_score": "30",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 138,
+      "url": "https://orac2.info/problem/138/",
+      "title": "Nav",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "4.0 seconds",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "4.0 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 139,
+      "url": "https://orac2.info/problem/139/",
+      "title": "Sculpture II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 141,
+      "url": "https://orac2.info/problem/141/",
+      "title": "Magic Squares",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 144,
+      "url": "https://orac2.info/problem/144/",
+      "title": "Diva III: A Note Gone Sour",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "divain.txt",
+        "Output File": "divaout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "divain.txt",
+          "Input File"
+        ],
+        [
+          "divaout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 145,
+      "url": "https://orac2.info/problem/145/",
+      "title": "Social Engineering",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.5 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "socialin.txt",
+        "Output File": "socialout.txt"
+      },
+      "pairs": [
+        [
+          "0.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "socialin.txt",
+          "Input File"
+        ],
+        [
+          "socialout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 147,
+      "url": "https://orac2.info/problem/147/",
+      "title": "Lollipops, Sweets and Chocolates II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "3 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "3 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 148,
+      "url": "https://orac2.info/problem/148/",
+      "title": "Stargazing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 149,
+      "url": "https://orac2.info/problem/149/",
+      "title": "Atlantis Rising",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 151,
+      "url": "https://orac2.info/problem/151/",
+      "title": "The FARIO Incident",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 152,
+      "url": "https://orac2.info/problem/152/",
+      "title": "Papa and Baby Frog",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 154,
+      "url": "https://orac2.info/problem/154/",
+      "title": "Cloud Cover",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 155,
+      "url": "https://orac2.info/problem/155/",
+      "title": "Torusia",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 157,
+      "url": "https://orac2.info/problem/157/",
+      "title": "Happy Feet",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 158,
+      "url": "https://orac2.info/problem/158/",
+      "title": "Frog",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 159,
+      "url": "https://orac2.info/problem/159/",
+      "title": "Greed",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 162,
+      "url": "https://orac2.info/problem/162/",
+      "title": "Slicing Paradise",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 163,
+      "url": "https://orac2.info/problem/163/",
+      "title": "Sunday Drive",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "drivein.txt",
+        "Output File": "driveout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "drivein.txt",
+          "Input File"
+        ],
+        [
+          "driveout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 165,
+      "url": "https://orac2.info/problem/165/",
+      "title": "Hiring Monks",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 167,
+      "url": "https://orac2.info/problem/167/",
+      "title": "Conveyor Belts",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.3333333333333 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "convin.txt",
+        "Output File": "convout.txt"
+      },
+      "pairs": [
+        [
+          "0.3333333333333 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "convin.txt",
+          "Input File"
+        ],
+        [
+          "convout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 168,
+      "url": "https://orac2.info/problem/168/",
+      "title": "Lollipops, Sweets and Chocolates",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 169,
+      "url": "https://orac2.info/problem/169/",
+      "title": "Bookshop",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 170,
+      "url": "https://orac2.info/problem/170/",
+      "title": "Negotiations",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 171,
+      "url": "https://orac2.info/problem/171/",
+      "title": "Space Invaders",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "spacein.txt",
+        "Output File": "spaceout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "spacein.txt",
+          "Input File"
+        ],
+        [
+          "spaceout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 172,
+      "url": "https://orac2.info/problem/172/",
+      "title": "Artclass",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 175,
+      "url": "https://orac2.info/problem/175/",
+      "title": "Cute Numbers",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 176,
+      "url": "https://orac2.info/problem/176/",
+      "title": "Lab Session",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.2 seconds",
+        "Memory Limit": "16.0 MiB",
+        "Input File": "labin.txt",
+        "Output File": "labout.txt"
+      },
+      "pairs": [
+        [
+          "0.2 seconds",
+          "Time Limit"
+        ],
+        [
+          "16.0 MiB",
+          "Memory Limit"
+        ],
+        [
+          "labin.txt",
+          "Input File"
+        ],
+        [
+          "labout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 179,
+      "url": "https://orac2.info/problem/179/",
+      "title": "Powers of Two",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.357 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "pow2in.txt",
+        "Output File": "pow2out.txt"
+      },
+      "pairs": [
+        [
+          "0.357 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "pow2in.txt",
+          "Input File"
+        ],
+        [
+          "pow2out.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 182,
+      "url": "https://orac2.info/problem/182/",
+      "title": "World Bus Driving Championships",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "busin.txt",
+        "Output File": "busout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "busin.txt",
+          "Input File"
+        ],
+        [
+          "busout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 188,
+      "url": "https://orac2.info/problem/188/",
+      "title": "Budgie Shots",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "shotin.txt",
+        "Output File": "shotout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "shotin.txt",
+          "Input File"
+        ],
+        [
+          "shotout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 189,
+      "url": "https://orac2.info/problem/189/",
+      "title": "The Virus",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 196,
+      "url": "https://orac2.info/problem/196/",
+      "title": "Measuring Jugs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.333333333333 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "jugsin.txt",
+        "Output File": "jugsout.txt"
+      },
+      "pairs": [
+        [
+          "0.333333333333 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "jugsin.txt",
+          "Input File"
+        ],
+        [
+          "jugsout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 198,
+      "url": "https://orac2.info/problem/198/",
+      "title": "Optimal Delivery",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "8 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "8 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 199,
+      "url": "https://orac2.info/problem/199/",
+      "title": "Corey's Party",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 200,
+      "url": "https://orac2.info/problem/200/",
+      "title": "Spies IV: The Case of the Missing Subtitle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "spiesin.txt",
+        "Output File": "spiesout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "spiesin.txt",
+          "Input File"
+        ],
+        [
+          "spiesout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 203,
+      "url": "https://orac2.info/problem/203/",
+      "title": "Pygmy Hippos",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 204,
+      "url": "https://orac2.info/problem/204/",
+      "title": "Missing Mango",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 206,
+      "url": "https://orac2.info/problem/206/",
+      "title": "Escape from Civilisation",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 207,
+      "url": "https://orac2.info/problem/207/",
+      "title": "No Ball",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 208,
+      "url": "https://orac2.info/problem/208/",
+      "title": "River",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 209,
+      "url": "https://orac2.info/problem/209/",
+      "title": "Baubles",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 210,
+      "url": "https://orac2.info/problem/210/",
+      "title": "Ladybugs II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 211,
+      "url": "https://orac2.info/problem/211/",
+      "title": "Ghost Encounters",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 212,
+      "url": "https://orac2.info/problem/212/",
+      "title": "Ninjas",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 213,
+      "url": "https://orac2.info/problem/213/",
+      "title": "Loss of Balance",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 216,
+      "url": "https://orac2.info/problem/216/",
+      "title": "Tennis Robot",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 218,
+      "url": "https://orac2.info/problem/218/",
+      "title": "Toy Factory",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 219,
+      "url": "https://orac2.info/problem/219/",
+      "title": "Friendly",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 220,
+      "url": "https://orac2.info/problem/220/",
+      "title": "Archery",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 221,
+      "url": "https://orac2.info/problem/221/",
+      "title": "Atlantis: The Beginning",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 224,
+      "url": "https://orac2.info/problem/224/",
+      "title": "Clocks",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "clockin.txt",
+        "Output File": "clockout.txt"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "clockin.txt",
+          "Input File"
+        ],
+        [
+          "clockout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 225,
+      "url": "https://orac2.info/problem/225/",
+      "title": "Tag",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 226,
+      "url": "https://orac2.info/problem/226/",
+      "title": "Heatwave",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 227,
+      "url": "https://orac2.info/problem/227/",
+      "title": "Guards",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 229,
+      "url": "https://orac2.info/problem/229/",
+      "title": "Dating Site IT",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 230,
+      "url": "https://orac2.info/problem/230/",
+      "title": "Island",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 231,
+      "url": "https://orac2.info/problem/231/",
+      "title": "Pam-can Retires",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 232,
+      "url": "https://orac2.info/problem/232/",
+      "title": "Sledges",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 235,
+      "url": "https://orac2.info/problem/235/",
+      "title": "Lucky Wheels of Doom",
+      "user_score": null,
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": []
+    },
+    {
+      "slug": 238,
+      "url": "https://orac2.info/problem/238/",
+      "title": "Beach Umbrellas",
+      "user_score": "88",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 240,
+      "url": "https://orac2.info/problem/240/",
+      "title": "Farmer Drama",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 244,
+      "url": "https://orac2.info/problem/244/",
+      "title": "Wet Chairs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 246,
+      "url": "https://orac2.info/problem/246/",
+      "title": "Tickets",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 247,
+      "url": "https://orac2.info/problem/247/",
+      "title": "Snap Dragons",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 248,
+      "url": "https://orac2.info/problem/248/",
+      "title": "Kiwileaks",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "leakin.txt",
+        "Output File": "leakout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "leakin.txt",
+          "Input File"
+        ],
+        [
+          "leakout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 249,
+      "url": "https://orac2.info/problem/249/",
+      "title": "Art, Key, Texture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 250,
+      "url": "https://orac2.info/problem/250/",
+      "title": "Cabinet Shuffle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 257,
+      "url": "https://orac2.info/problem/257/",
+      "title": "Invasion",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 259,
+      "url": "https://orac2.info/problem/259/",
+      "title": "Flatman's Tower",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 260,
+      "url": "https://orac2.info/problem/260/",
+      "title": "Chocolate II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.5 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "0.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 261,
+      "url": "https://orac2.info/problem/261/",
+      "title": "Settling Debts",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 262,
+      "url": "https://orac2.info/problem/262/",
+      "title": "Pirates",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 264,
+      "url": "https://orac2.info/problem/264/",
+      "title": "Blue",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 265,
+      "url": "https://orac2.info/problem/265/",
+      "title": "Street Construction",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 267,
+      "url": "https://orac2.info/problem/267/",
+      "title": "Landmark",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 268,
+      "url": "https://orac2.info/problem/268/",
+      "title": "Alien",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 269,
+      "url": "https://orac2.info/problem/269/",
+      "title": "Clam Oil",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "clamin.txt",
+        "Output File": "clamout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "clamin.txt",
+          "Input File"
+        ],
+        [
+          "clamout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 272,
+      "url": "https://orac2.info/problem/272/",
+      "title": "Restaurants",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 274,
+      "url": "https://orac2.info/problem/274/",
+      "title": "Snap Dragons III: Binary Snap",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 275,
+      "url": "https://orac2.info/problem/275/",
+      "title": "Belts",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 276,
+      "url": "https://orac2.info/problem/276/",
+      "title": "Pipes",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "pipesin.txt",
+        "Output File": "pipesout.txt"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "pipesin.txt",
+          "Input File"
+        ],
+        [
+          "pipesout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 277,
+      "url": "https://orac2.info/problem/277/",
+      "title": "Flight Planning II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 278,
+      "url": "https://orac2.info/problem/278/",
+      "title": "Election",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 280,
+      "url": "https://orac2.info/problem/280/",
+      "title": "Pair Programming",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "5 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "5 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 281,
+      "url": "https://orac2.info/problem/281/",
+      "title": "Conga Line",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.3 seconds",
+        "Memory Limit": "256 MiB",
+        "Input File": "congain.txt",
+        "Output File": "congaout.txt"
+      },
+      "pairs": [
+        [
+          "0.3 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "congain.txt",
+          "Input File"
+        ],
+        [
+          "congaout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 282,
+      "url": "https://orac2.info/problem/282/",
+      "title": "Fragrance",
+      "user_score": "100",
+      "stats": {},
+      "pairs": [],
+      "languages": []
+    },
+    {
+      "slug": 283,
+      "url": "https://orac2.info/problem/283/",
+      "title": "Posters",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 284,
+      "url": "https://orac2.info/problem/284/",
+      "title": "Cats III: Off with their heads",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "cats.in",
+        "Output File": "cats.out"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "cats.in",
+          "Input File"
+        ],
+        [
+          "cats.out",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 287,
+      "url": "https://orac2.info/problem/287/",
+      "title": "Rock Climbing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 288,
+      "url": "https://orac2.info/problem/288/",
+      "title": "Crowd Surfing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 290,
+      "url": "https://orac2.info/problem/290/",
+      "title": "Connect",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 291,
+      "url": "https://orac2.info/problem/291/",
+      "title": "Super Maria",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 292,
+      "url": "https://orac2.info/problem/292/",
+      "title": "Bookshelf",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 293,
+      "url": "https://orac2.info/problem/293/",
+      "title": "Secret chamber of the Giza pyramid",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "3 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "3 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 294,
+      "url": "https://orac2.info/problem/294/",
+      "title": "Sculpture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 295,
+      "url": "https://orac2.info/problem/295/",
+      "title": "Save-It",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 296,
+      "url": "https://orac2.info/problem/296/",
+      "title": "Restaurants II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 300,
+      "url": "https://orac2.info/problem/300/",
+      "title": "Sleight of Hand",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 301,
+      "url": "https://orac2.info/problem/301/",
+      "title": "Carmen Sanfrancisco",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 302,
+      "url": "https://orac2.info/problem/302/",
+      "title": "Graffiti",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 303,
+      "url": "https://orac2.info/problem/303/",
+      "title": "NORT",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 304,
+      "url": "https://orac2.info/problem/304/",
+      "title": "Spies V: Voices in the Dark",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 305,
+      "url": "https://orac2.info/problem/305/",
+      "title": "House of a Thousand Blades",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 306,
+      "url": "https://orac2.info/problem/306/",
+      "title": "Trains",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB",
+        "Input File": "trains.in",
+        "Output File": "trains.out"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ],
+        [
+          "trains.in",
+          "Input File"
+        ],
+        [
+          "trains.out",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 308,
+      "url": "https://orac2.info/problem/308/",
+      "title": "Chimera II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 309,
+      "url": "https://orac2.info/problem/309/",
+      "title": "Ladybugs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 312,
+      "url": "https://orac2.info/problem/312/",
+      "title": "Vitamin D",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 313,
+      "url": "https://orac2.info/problem/313/",
+      "title": "Human LCD",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 316,
+      "url": "https://orac2.info/problem/316/",
+      "title": "Master Chef",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 317,
+      "url": "https://orac2.info/problem/317/",
+      "title": "The Nightlight",
+      "user_score": "20",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 319,
+      "url": "https://orac2.info/problem/319/",
+      "title": "Russian Dolls",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 321,
+      "url": "https://orac2.info/problem/321/",
+      "title": "Castle Cavalry",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 323,
+      "url": "https://orac2.info/problem/323/",
+      "title": "Frequent Flyer",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 324,
+      "url": "https://orac2.info/problem/324/",
+      "title": "Counting to Infinity",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 325,
+      "url": "https://orac2.info/problem/325/",
+      "title": "Encyclopedia",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 328,
+      "url": "https://orac2.info/problem/328/",
+      "title": "A Dish Best Served Cold",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 329,
+      "url": "https://orac2.info/problem/329/",
+      "title": "Mixed Fraction",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 330,
+      "url": "https://orac2.info/problem/330/",
+      "title": "Sitting or Standing?",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 331,
+      "url": "https://orac2.info/problem/331/",
+      "title": "The Tremendous Tak-Tak Tree",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 332,
+      "url": "https://orac2.info/problem/332/",
+      "title": "Addition",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 333,
+      "url": "https://orac2.info/problem/333/",
+      "title": "Friendlist",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "64.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "64.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 334,
+      "url": "https://orac2.info/problem/334/",
+      "title": "Triple Hunting",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 336,
+      "url": "https://orac2.info/problem/336/",
+      "title": "A Mindbending Scenario",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.05 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "0.05 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 338,
+      "url": "https://orac2.info/problem/338/",
+      "title": "Dictionary",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 340,
+      "url": "https://orac2.info/problem/340/",
+      "title": "Drought",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 378,
+      "url": "https://orac2.info/problem/378/",
+      "title": "Giant Hippos",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "512.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "512.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 382,
+      "url": "https://orac2.info/problem/382/",
+      "title": "Maddy's Party",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 386,
+      "url": "https://orac2.info/problem/386/",
+      "title": "Darkcycle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 388,
+      "url": "https://orac2.info/problem/388/",
+      "title": "Collision Free Swarming",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "3 seconds",
+        "Memory Limit": "128 MiB"
+      },
+      "pairs": [
+        [
+          "3 seconds",
+          "Time Limit"
+        ],
+        [
+          "128 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 478,
+      "url": "https://orac2.info/problem/478/",
+      "title": "AIOLI",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 659,
+      "url": "https://orac2.info/problem/659/",
+      "title": "Quicksort",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.4 seconds",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "0.4 seconds",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 738,
+      "url": "https://orac2.info/problem/738/",
+      "title": "Gossip Chains",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.333333333333 seconds",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "0.333333333333 seconds",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 745,
+      "url": "https://orac2.info/problem/745/",
+      "title": "Stacks",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256.0 MiB",
+        "Input File": "stacksin.txt",
+        "Output File": "stacksout.txt"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ],
+        [
+          "stacksin.txt",
+          "Input File"
+        ],
+        [
+          "stacksout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 752,
+      "url": "https://orac2.info/problem/752/",
+      "title": "Queues 2",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2.0 seconds",
+        "Memory Limit": "256.0 MiB",
+        "Input File": "queuesin.txt",
+        "Output File": "queuesout.txt"
+      },
+      "pairs": [
+        [
+          "2.0 seconds",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ],
+        [
+          "queuesin.txt",
+          "Input File"
+        ],
+        [
+          "queuesout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 795,
+      "url": "https://orac2.info/problem/795/",
+      "title": "Hailstone Sequences",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 800,
+      "url": "https://orac2.info/problem/800/",
+      "title": "Genius",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.05 seconds",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "0.05 seconds",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 872,
+      "url": "https://orac2.info/problem/872/",
+      "title": "Twin Prime Conjecture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.1 seconds",
+        "Memory Limit": "256.0 MiB",
+        "Input File": "primein.txt",
+        "Output File": "primeout.txt"
+      },
+      "pairs": [
+        [
+          "0.1 seconds",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ],
+        [
+          "primein.txt",
+          "Input File"
+        ],
+        [
+          "primeout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 935,
+      "url": "https://orac2.info/problem/935/",
+      "title": "Tiling",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "64.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "64.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 947,
+      "url": "https://orac2.info/problem/947/",
+      "title": "Pairs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256.0 MiB",
+        "Input File": "pairin.txt",
+        "Output File": "pairout.txt"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ],
+        [
+          "pairin.txt",
+          "Input File"
+        ],
+        [
+          "pairout.txt",
+          "Output File"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 951,
+      "url": "https://orac2.info/problem/951/",
+      "title": "Oddjobs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2.0 seconds",
+        "Memory Limit": "128.0 MiB"
+      },
+      "pairs": [
+        [
+          "2.0 seconds",
+          "Time Limit"
+        ],
+        [
+          "128.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 978,
+      "url": "https://orac2.info/problem/978/",
+      "title": "King Arthur",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.2 seconds",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "0.2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 982,
+      "url": "https://orac2.info/problem/982/",
+      "title": "Culture",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1059,
+      "url": "https://orac2.info/problem/1059/",
+      "title": "River II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1061,
+      "url": "https://orac2.info/problem/1061/",
+      "title": "Telefrogs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1062,
+      "url": "https://orac2.info/problem/1062/",
+      "title": "Lucky Symbols",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "30 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "30 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 1080,
+      "url": "https://orac2.info/problem/1080/",
+      "title": "Snap Dragons: Accumulate",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1097,
+      "url": "https://orac2.info/problem/1097/",
+      "title": "Melody",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1098,
+      "url": "https://orac2.info/problem/1098/",
+      "title": "Robot Vacuum",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1099,
+      "url": "https://orac2.info/problem/1099/",
+      "title": "Art Class II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1100,
+      "url": "https://orac2.info/problem/1100/",
+      "title": "Laser Cutter",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1101,
+      "url": "https://orac2.info/problem/1101/",
+      "title": "Space Mission",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1102,
+      "url": "https://orac2.info/problem/1102/",
+      "title": "Social Distancing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1104,
+      "url": "https://orac2.info/problem/1104/",
+      "title": "Swapsies",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.4 seconds",
+        "Memory Limit": "128.0 MiB"
+      },
+      "pairs": [
+        [
+          "0.4 seconds",
+          "Time Limit"
+        ],
+        [
+          "128.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1105,
+      "url": "https://orac2.info/problem/1105/",
+      "title": "A Not So Simple Sort",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2.0 seconds",
+        "Memory Limit": "128.0 MiB"
+      },
+      "pairs": [
+        [
+          "2.0 seconds",
+          "Time Limit"
+        ],
+        [
+          "128.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1106,
+      "url": "https://orac2.info/problem/1106/",
+      "title": "Bernard's Magic Needles",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.2 seconds",
+        "Memory Limit": "128.0 MiB"
+      },
+      "pairs": [
+        [
+          "0.2 seconds",
+          "Time Limit"
+        ],
+        [
+          "128.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1107,
+      "url": "https://orac2.info/problem/1107/",
+      "title": "Bracket Matching",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "512.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "512.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1108,
+      "url": "https://orac2.info/problem/1108/",
+      "title": "Adjacency List",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "512.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "512.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1111,
+      "url": "https://orac2.info/problem/1111/",
+      "title": "Pie a la Mode",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "128.0 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "128.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1138,
+      "url": "https://orac2.info/problem/1138/",
+      "title": "Winter",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1139,
+      "url": "https://orac2.info/problem/1139/",
+      "title": "MAKE SQUARE",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "4 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "4 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1140,
+      "url": "https://orac2.info/problem/1140/",
+      "title": "Lazy Hike",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1141,
+      "url": "https://orac2.info/problem/1141/",
+      "title": "Alternating Jumps",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1142,
+      "url": "https://orac2.info/problem/1142/",
+      "title": "Crop Circles",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1143,
+      "url": "https://orac2.info/problem/1143/",
+      "title": "Hippo Marshes",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1144,
+      "url": "https://orac2.info/problem/1144/",
+      "title": "Koh-Lanta",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "3 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "3 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1145,
+      "url": "https://orac2.info/problem/1145/",
+      "title": "Audition",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1146,
+      "url": "https://orac2.info/problem/1146/",
+      "title": "Fair Meetings",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1147,
+      "url": "https://orac2.info/problem/1147/",
+      "title": "Ramp",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.5 seconds",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "0.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1193,
+      "url": "https://orac2.info/problem/1193/",
+      "title": "Election II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1194,
+      "url": "https://orac2.info/problem/1194/",
+      "title": "Beautiful Buildings",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1195,
+      "url": "https://orac2.info/problem/1195/",
+      "title": "Level Ground",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1196,
+      "url": "https://orac2.info/problem/1196/",
+      "title": "TSP",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1197,
+      "url": "https://orac2.info/problem/1197/",
+      "title": "Composing Pyramids",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1198,
+      "url": "https://orac2.info/problem/1198/",
+      "title": "Spaceship Shuffle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1199,
+      "url": "https://orac2.info/problem/1199/",
+      "title": "Showmatch",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1201,
+      "url": "https://orac2.info/problem/1201/",
+      "title": "Largest Rectangle in a Histogram",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1215,
+      "url": "https://orac2.info/problem/1215/",
+      "title": "Sewers",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1216,
+      "url": "https://orac2.info/problem/1216/",
+      "title": "Ecofriendly Trip",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "3 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "3 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1217,
+      "url": "https://orac2.info/problem/1217/",
+      "title": "Hedge Maze",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "3 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "3 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1218,
+      "url": "https://orac2.info/problem/1218/",
+      "title": "Bongi",
+      "user_score": "100",
+      "stats": {},
+      "pairs": [],
+      "languages": []
+    },
+    {
+      "slug": 1219,
+      "url": "https://orac2.info/problem/1219/",
+      "title": "Sculpture III",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1220,
+      "url": "https://orac2.info/problem/1220/",
+      "title": "Bifrost",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1221,
+      "url": "https://orac2.info/problem/1221/",
+      "title": "Pinnacle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1222,
+      "url": "https://orac2.info/problem/1222/",
+      "title": "Chocolate Bar",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1223,
+      "url": "https://orac2.info/problem/1223/",
+      "title": "Pearls",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "0.5 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "0.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1224,
+      "url": "https://orac2.info/problem/1224/",
+      "title": "Electrical Fault",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1297,
+      "url": "https://orac2.info/problem/1297/",
+      "title": "Making Bank",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1298,
+      "url": "https://orac2.info/problem/1298/",
+      "title": "Wheeling and Dealing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1299,
+      "url": "https://orac2.info/problem/1299/",
+      "title": "TeleTrip",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1300,
+      "url": "https://orac2.info/problem/1300/",
+      "title": "Yet Another Lights Problem",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2.0 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "2.0 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1301,
+      "url": "https://orac2.info/problem/1301/",
+      "title": "Shoptimality",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1302,
+      "url": "https://orac2.info/problem/1302/",
+      "title": "Distincto's Raffle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1306,
+      "url": "https://orac2.info/problem/1306/",
+      "title": "Triple Hunting (C++ Only)",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1307,
+      "url": "https://orac2.info/problem/1307/",
+      "title": "Counting to Infinity (C++ Only)",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1308,
+      "url": "https://orac2.info/problem/1308/",
+      "title": "Sitting or Standing? (C++ Only)",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1309,
+      "url": "https://orac2.info/problem/1309/",
+      "title": "Addition (C++ Only)",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1310,
+      "url": "https://orac2.info/problem/1310/",
+      "title": "A Dish Best Served Cold (C++ Only)",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++20"
+      ]
+    },
+    {
+      "slug": 1330,
+      "url": "https://orac2.info/problem/1330/",
+      "title": "Next Higher Building",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512.0 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512.0 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1373,
+      "url": "https://orac2.info/problem/1373/",
+      "title": "Breaking Bars",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1374,
+      "url": "https://orac2.info/problem/1374/",
+      "title": "Mixing Madness",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1375,
+      "url": "https://orac2.info/problem/1375/",
+      "title": "Jealousy II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "3.5 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "3.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1376,
+      "url": "https://orac2.info/problem/1376/",
+      "title": "Winter II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1381,
+      "url": "https://orac2.info/problem/1381/",
+      "title": "Speed Friending",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.2 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.2 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1382,
+      "url": "https://orac2.info/problem/1382/",
+      "title": "Curator Catastrophe",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1.2 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.2 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1383,
+      "url": "https://orac2.info/problem/1383/",
+      "title": "Overcycle",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1392,
+      "url": "https://orac2.info/problem/1392/",
+      "title": "Hedge Maze II",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 1393,
+      "url": "https://orac2.info/problem/1393/",
+      "title": "Maximum Matrix",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1394,
+      "url": "https://orac2.info/problem/1394/",
+      "title": "Beacons",
+      "user_score": "79",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1415,
+      "url": "https://orac2.info/problem/1415/",
+      "title": "Palindrome",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1461,
+      "url": "https://orac2.info/problem/1461/",
+      "title": "Backpacking",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1462,
+      "url": "https://orac2.info/problem/1462/",
+      "title": "Atlantis III: Twin Rivers",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1463,
+      "url": "https://orac2.info/problem/1463/",
+      "title": "Javelin",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1464,
+      "url": "https://orac2.info/problem/1464/",
+      "title": "Subbookkeeper",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1465,
+      "url": "https://orac2.info/problem/1465/",
+      "title": "Shopping Spree",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1466,
+      "url": "https://orac2.info/problem/1466/",
+      "title": "Tennis Robot II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1467,
+      "url": "https://orac2.info/problem/1467/",
+      "title": "Balancing Sculptures",
+      "user_score": "95.79",
+      "stats": {},
+      "pairs": [],
+      "languages": []
+    },
+    {
+      "slug": 1468,
+      "url": "https://orac2.info/problem/1468/",
+      "title": "Beacons",
+      "user_score": "90.06",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1532,
+      "url": "https://orac2.info/problem/1532/",
+      "title": "Buildings",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1025 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1025 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1533,
+      "url": "https://orac2.info/problem/1533/",
+      "title": "Kth Number",
+      "user_score": "85.00",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 1534,
+      "url": "https://orac2.info/problem/1534/",
+      "title": "Amazing Game II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1535,
+      "url": "https://orac2.info/problem/1535/",
+      "title": "Retail Empire",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1536,
+      "url": "https://orac2.info/problem/1536/",
+      "title": "Flooding",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1.5 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1537,
+      "url": "https://orac2.info/problem/1537/",
+      "title": "Tree Dash",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "2.5 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "2.5 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1538,
+      "url": "https://orac2.info/problem/1538/",
+      "title": "Arrayser",
+      "user_score": "99.70",
+      "stats": {
+        "Time Limit": "40 seconds",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "40 seconds",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 1613,
+      "url": "https://orac2.info/problem/1613/",
+      "title": "Houses",
+      "user_score": "11",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1614,
+      "url": "https://orac2.info/problem/1614/",
+      "title": "IOI Team Announcement",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1615,
+      "url": "https://orac2.info/problem/1615/",
+      "title": "Treerayser",
+      "user_score": "16",
+      "stats": {
+        "Time Limit": "1.0 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1.0 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1617,
+      "url": "https://orac2.info/problem/1617/",
+      "title": "Buried Treasure",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1618,
+      "url": "https://orac2.info/problem/1618/",
+      "title": "ORAC",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1619,
+      "url": "https://orac2.info/problem/1619/",
+      "title": "Off the Track",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1620,
+      "url": "https://orac2.info/problem/1620/",
+      "title": "Robot Writing",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1621,
+      "url": "https://orac2.info/problem/1621/",
+      "title": "Soccer Match",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1622,
+      "url": "https://orac2.info/problem/1622/",
+      "title": "Pairing Cards",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1663,
+      "url": "https://orac2.info/problem/1663/",
+      "title": "BreadCrumbs",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 1664,
+      "url": "https://orac2.info/problem/1664/",
+      "title": "Perfection",
+      "user_score": "25",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1665,
+      "url": "https://orac2.info/problem/1665/",
+      "title": "Hedge Maze III",
+      "user_score": "0",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "1024 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "1024 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11"
+      ]
+    },
+    {
+      "slug": 1747,
+      "url": "https://orac2.info/problem/1747/",
+      "title": "Mundane Square",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1748,
+      "url": "https://orac2.info/problem/1748/",
+      "title": "Discount Destinations",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1749,
+      "url": "https://orac2.info/problem/1749/",
+      "title": "IGM",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1750,
+      "url": "https://orac2.info/problem/1750/",
+      "title": "Jump on Platforms",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1751,
+      "url": "https://orac2.info/problem/1751/",
+      "title": "Prime Minister",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1752,
+      "url": "https://orac2.info/problem/1752/",
+      "title": "Sunday Drive II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1753,
+      "url": "https://orac2.info/problem/1753/",
+      "title": "Get Rich Quick",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1754,
+      "url": "https://orac2.info/problem/1754/",
+      "title": "Pairing Cards 2",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1755,
+      "url": "https://orac2.info/problem/1755/",
+      "title": "Conga Line (Redux)",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1756,
+      "url": "https://orac2.info/problem/1756/",
+      "title": "Forest Frequencies",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1757,
+      "url": "https://orac2.info/problem/1757/",
+      "title": "Beautiful Buildings 2",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1758,
+      "url": "https://orac2.info/problem/1758/",
+      "title": "Magic Slime",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "2 seconds",
+        "Memory Limit": "512 MiB"
+      },
+      "pairs": [
+        [
+          "2 seconds",
+          "Time Limit"
+        ],
+        [
+          "512 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1759,
+      "url": "https://orac2.info/problem/1759/",
+      "title": "Emptying Vaults",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1760,
+      "url": "https://orac2.info/problem/1760/",
+      "title": "Outbreak",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1761,
+      "url": "https://orac2.info/problem/1761/",
+      "title": "Human LCD II",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    },
+    {
+      "slug": 1762,
+      "url": "https://orac2.info/problem/1762/",
+      "title": "Conformity",
+      "user_score": "100",
+      "stats": {
+        "Time Limit": "1 second",
+        "Memory Limit": "256 MiB"
+      },
+      "pairs": [
+        [
+          "1 second",
+          "Time Limit"
+        ],
+        [
+          "256 MiB",
+          "Memory Limit"
+        ]
+      ],
+      "languages": [
+        "C++11",
+        "C++20",
+        "Python 3",
+        "Python 3 (PyPy)",
+        "Haskell",
+        "Java"
+      ]
+    }
+  ]
+}
