@@ -1,0 +1,2410 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="utf-8">
+        <title>Problems</title>
+        <style>
+            :root {
+                --bg: #f8fafc;
+                --surface: #ffffff;
+                --border: #e2e8f0;
+                --text: #0f172a;
+                --muted: #64748b;
+                --accent: #1d4ed8;
+            }
+
+            * {
+                box-sizing: border-box;
+            }
+
+            body {
+                font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+                margin: 1.25rem auto;
+                max-width: 900px;
+                padding: 0 0.85rem;
+                font-size: 14px;
+                line-height: 1.4;
+                color: var(--text);
+                background: var(--bg);
+            }
+
+            .topbar {
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                gap: 0.75rem;
+                margin-bottom: 0.85rem;
+            }
+
+            h1 {
+                font-size: 1.25rem;
+                margin: 0;
+                font-weight: 650;
+            }
+
+            h2 {
+                font-size: 0.95rem;
+                margin: 1rem 0 0.4rem;
+                font-weight: 650;
+            }
+
+            a {
+                color: var(--accent);
+                text-decoration: none;
+            }
+
+            a:hover {
+                text-decoration: underline;
+            }
+
+            .toolbar {
+                display: flex;
+                gap: 0.4rem;
+            }
+
+            .btn {
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 5px;
+                padding: 0.25rem 0.55rem;
+                font-size: 0.8rem;
+                color: var(--text);
+                cursor: pointer;
+            }
+
+            .btn:hover {
+                background: #f1f5f9;
+            }
+
+            details.set-box {
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 6px;
+                margin-bottom: 0.5rem;
+                overflow: hidden;
+            }
+
+            summary.set-summary {
+                list-style: none;
+                cursor: pointer;
+                padding: 0.48rem 0.75rem;
+                font-weight: 600;
+                font-size: 0.9rem;
+                display: flex;
+                align-items: center;
+                justify-content: space-between;
+                background: #f1f5f9;
+                user-select: none;
+            }
+
+            summary.set-summary::-webkit-details-marker {
+                display: none;
+            }
+
+            summary.set-summary::before {
+                content: "▸";
+                margin-right: 0.45rem;
+                color: var(--muted);
+                display: inline-block;
+                transition: transform 0.12s ease;
+            }
+
+            details[open] > summary.set-summary::before {
+                transform: rotate(90deg);
+            }
+
+            .set-left {
+                display: flex;
+                align-items: center;
+            }
+
+            .set-count {
+                font-size: 0.75rem;
+                color: var(--muted);
+                font-weight: 500;
+            }
+
+            ul.prob-list {
+                list-style: none;
+                margin: 0;
+                padding: 0.25rem 0.75rem 0.45rem 1.35rem;
+                display: grid;
+                grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+                gap: 0.15rem 0.9rem;
+            }
+
+            ul.prob-list li {
+                padding: 0.12rem 0;
+                font-size: 0.86rem;
+            }
+
+            table.stats-table {
+                border-collapse: collapse;
+                width: 100%;
+                max-width: 560px;
+                background: var(--surface);
+                border: 1px solid var(--border);
+                border-radius: 6px;
+                overflow: hidden;
+                font-size: 0.85rem;
+            }
+
+            table.stats-table th, table.stats-table td {
+                border-bottom: 1px solid var(--border);
+                padding: 0.35rem 0.6rem;
+                text-align: left;
+            }
+
+            table.stats-table th {
+                background: #f1f5f9;
+                width: 38%;
+                font-weight: 600;
+            }
+
+            table.stats-table tr:last-child th, table.stats-table tr:last-child td {
+                border-bottom: none;
+            }
+
+            .pdf-bar {
+                margin: 0.3rem 0 0.45rem;
+                font-size: 0.85rem;
+            }
+
+            iframe.pdf-frame {
+                width: 100%;
+                height: 68vh;
+                min-height: 420px;
+                border: 1px solid var(--border);
+                border-radius: 6px;
+                background: var(--surface);
+            }
+
+            .muted {
+                color: var(--muted);
+                font-size: 0.85rem;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="topbar">
+            <h1>Problems</h1>
+            <div class="toolbar">
+                <button type="button" class="btn" id="expand-all">Expand all</button>
+                <button type="button" class="btn" id="collapse-all">Collapse all</button>
+            </div>
+        </div>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Problems</span>
+                <span class="set-count">13</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/332.html">Addition</a>
+                </li>
+                <li>
+                    <a href="problems/330.html">Sitting or Standing?</a>
+                </li>
+                <li>
+                    <a href="problems/329.html">Mixed Fraction</a>
+                </li>
+                <li>
+                    <a href="problems/331.html">The Tremendous Tak-Tak Tree</a>
+                </li>
+                <li>
+                    <a href="problems/324.html">Counting to Infinity</a>
+                </li>
+                <li>
+                    <a href="problems/328.html">A Dish Best Served Cold</a>
+                </li>
+                <li>
+                    <a href="problems/340.html">Drought</a>
+                </li>
+                <li>
+                    <a href="problems/325.html">Encyclopedia</a>
+                </li>
+                <li>
+                    <a href="problems/338.html">Dictionary</a>
+                </li>
+                <li>
+                    <a href="problems/334.html">Triple Hunting</a>
+                </li>
+                <li>
+                    <a href="problems/333.html">Friendlist</a>
+                </li>
+                <li>
+                    <a href="problems/1415.html">Palindrome</a>
+                </li>
+                <li>
+                    <a href="problems/336.html">A Mindbending Scenario</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Set I: AIO problems</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/212.html">Ninjas</a>
+                </li>
+                <li>
+                    <a href="problems/262.html">Pirates</a>
+                </li>
+                <li>
+                    <a href="problems/265.html">Street Construction</a>
+                </li>
+                <li>
+                    <a href="problems/204.html">Missing Mango</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Set I: AIO problems (Challenge!)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/3.html">Vases</a>
+                </li>
+                <li>
+                    <a href="problems/303.html">NORT</a>
+                </li>
+                <li>
+                    <a href="problems/23.html">Snap Dragons II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Set II: AIO problems</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/982.html">Culture</a>
+                </li>
+                <li>
+                    <a href="problems/175.html">Cute Numbers</a>
+                </li>
+                <li>
+                    <a href="problems/309.html">Ladybugs</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Set II: AIO problems (Challenge!)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/121.html">Fashion Statement</a>
+                </li>
+                <li>
+                    <a href="problems/1099.html">Art Class II</a>
+                </li>
+                <li>
+                    <a href="problems/795.html">Hailstone Sequences</a>
+                </li>
+                <li>
+                    <a href="problems/39.html">Nomnomnom</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Set IV: AIO problems</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/321.html">Castle Cavalry</a>
+                </li>
+                <li>
+                    <a href="problems/1098.html">Robot Vacuum</a>
+                </li>
+                <li>
+                    <a href="problems/800.html">Genius</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Starter Set IV: AIO problems (Challenge!)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/247.html">Snap Dragons</a>
+                </li>
+                <li>
+                    <a href="problems/1097.html">Melody</a>
+                </li>
+                <li>
+                    <a href="problems/308.html">Chimera II</a>
+                </li>
+                <li>
+                    <a href="problems/107.html">Choreography</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Introductory AIO problems I</span>
+                <span class="set-count">8</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/175.html">Cute Numbers</a>
+                </li>
+                <li>
+                    <a href="problems/309.html">Ladybugs</a>
+                </li>
+                <li>
+                    <a href="problems/212.html">Ninjas</a>
+                </li>
+                <li>
+                    <a href="problems/3.html">Vases</a>
+                </li>
+                <li>
+                    <a href="problems/262.html">Pirates</a>
+                </li>
+                <li>
+                    <a href="problems/303.html">NORT</a>
+                </li>
+                <li>
+                    <a href="problems/121.html">Fashion Statement</a>
+                </li>
+                <li>
+                    <a href="problems/23.html">Snap Dragons II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO Invitational Sample Paper I</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1755.html">Conga Line (Redux)</a>
+                </li>
+                <li>
+                    <a href="problems/478.html">AIOLI</a>
+                </li>
+                <li>
+                    <a href="problems/1753.html">Get Rich Quick</a>
+                </li>
+                <li>
+                    <a href="problems/1754.html">Pairing Cards 2</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO Invitational Sample Paper II</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1080.html">Snap Dragons: Accumulate</a>
+                </li>
+                <li>
+                    <a href="problems/1758.html">Magic Slime</a>
+                </li>
+                <li>
+                    <a href="problems/1757.html">Beautiful Buildings 2</a>
+                </li>
+                <li>
+                    <a href="problems/1756.html">Forest Frequencies</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2026</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1750.html">Jump on Platforms</a>
+                </li>
+                <li>
+                    <a href="problems/1749.html">IGM</a>
+                </li>
+                <li>
+                    <a href="problems/1748.html">Discount Destinations</a>
+                </li>
+                <li>
+                    <a href="problems/1752.html">Sunday Drive II</a>
+                </li>
+                <li>
+                    <a href="problems/1751.html">Prime Minister</a>
+                </li>
+                <li>
+                    <a href="problems/1747.html">Mundane Square</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2025</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1621.html">Soccer Match</a>
+                </li>
+                <li>
+                    <a href="problems/1617.html">Buried Treasure</a>
+                </li>
+                <li>
+                    <a href="problems/1619.html">Off the Track</a>
+                </li>
+                <li>
+                    <a href="problems/1618.html">ORAC</a>
+                </li>
+                <li>
+                    <a href="problems/1622.html">Pairing Cards</a>
+                </li>
+                <li>
+                    <a href="problems/1620.html">Robot Writing</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2024</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1463.html">Javelin</a>
+                </li>
+                <li>
+                    <a href="problems/1464.html">Subbookkeeper</a>
+                </li>
+                <li>
+                    <a href="problems/1465.html">Shopping Spree</a>
+                </li>
+                <li>
+                    <a href="problems/1461.html">Backpacking</a>
+                </li>
+                <li>
+                    <a href="problems/1466.html">Tennis Robot II</a>
+                </li>
+                <li>
+                    <a href="problems/1462.html">Atlantis III: Twin Rivers</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2023</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1299.html">TeleTrip</a>
+                </li>
+                <li>
+                    <a href="problems/1302.html">Distincto &#x27;s Raffle</a>
+                </li>
+                <li>
+                    <a href="problems/1297.html">Making Bank</a>
+                </li>
+                <li>
+                    <a href="problems/1301.html">Shoptimality</a>
+                </li>
+                <li>
+                    <a href="problems/1298.html">Wheeling and Dealing</a>
+                </li>
+                <li>
+                    <a href="problems/1300.html">Yet Another Lights Problem</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2022</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1193.html">Election II</a>
+                </li>
+                <li>
+                    <a href="problems/1195.html">Level Ground</a>
+                </li>
+                <li>
+                    <a href="problems/1196.html">TSP</a>
+                </li>
+                <li>
+                    <a href="problems/1194.html">Beautiful Buildings</a>
+                </li>
+                <li>
+                    <a href="problems/1197.html">Composing Pyramids</a>
+                </li>
+                <li>
+                    <a href="problems/1198.html">Spaceship Shuffle</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2021</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1098.html">Robot Vacuum</a>
+                </li>
+                <li>
+                    <a href="problems/1099.html">Art Class II</a>
+                </li>
+                <li>
+                    <a href="problems/1097.html">Melody</a>
+                </li>
+                <li>
+                    <a href="problems/1102.html">Social Distancing</a>
+                </li>
+                <li>
+                    <a href="problems/1101.html">Space Mission</a>
+                </li>
+                <li>
+                    <a href="problems/1100.html">Laser Cutter</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2020</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/209.html">Baubles</a>
+                </li>
+                <li>
+                    <a href="problems/13.html">Cookies</a>
+                </li>
+                <li>
+                    <a href="problems/211.html">Ghost Encounters</a>
+                </li>
+                <li>
+                    <a href="problems/216.html">Tennis Robot</a>
+                </li>
+                <li>
+                    <a href="problems/210.html">Ladybugs II</a>
+                </li>
+                <li>
+                    <a href="problems/238.html">Beach Umbrellas</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2019</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/3.html">Vases</a>
+                </li>
+                <li>
+                    <a href="problems/112.html">RPS</a>
+                </li>
+                <li>
+                    <a href="problems/165.html">Hiring Monks</a>
+                </li>
+                <li>
+                    <a href="problems/50.html">Medusa &#x27;s Snakes</a>
+                </li>
+                <li>
+                    <a href="problems/106.html">Evading Capture</a>
+                </li>
+                <li>
+                    <a href="problems/147.html">Lollipops, Sweets and Chocolates II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2018 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/265.html">Street Construction</a>
+                </li>
+                <li>
+                    <a href="problems/321.html">Castle Cavalry</a>
+                </li>
+                <li>
+                    <a href="problems/154.html">Cloud Cover</a>
+                </li>
+                <li>
+                    <a href="problems/53.html">Janitor</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2018 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/265.html">Street Construction</a>
+                </li>
+                <li>
+                    <a href="problems/154.html">Cloud Cover</a>
+                </li>
+                <li>
+                    <a href="problems/53.html">Janitor</a>
+                </li>
+                <li>
+                    <a href="problems/130.html">Detective</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2017 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/204.html">Missing Mango</a>
+                </li>
+                <li>
+                    <a href="problems/225.html">Tag</a>
+                </li>
+                <li>
+                    <a href="problems/122.html">Snake Charmer</a>
+                </li>
+                <li>
+                    <a href="problems/308.html">Chimera II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2017 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/4.html">Concealed Coconut</a>
+                </li>
+                <li>
+                    <a href="problems/122.html">Snake Charmer</a>
+                </li>
+                <li>
+                    <a href="problems/308.html">Chimera II</a>
+                </li>
+                <li>
+                    <a href="problems/168.html">Lollipops, Sweets and Chocolates</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2016 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/141.html">Magic Squares</a>
+                </li>
+                <li>
+                    <a href="problems/240.html">Farmer Drama</a>
+                </li>
+                <li>
+                    <a href="problems/139.html">Sculpture II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2016 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/75.html">Probe</a>
+                </li>
+                <li>
+                    <a href="problems/101.html">Balancing Aeroplanes II</a>
+                </li>
+                <li>
+                    <a href="problems/8.html">Carmen Sanfrancisco II: Bank Robbing</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2015 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/23.html">Snap Dragons II</a>
+                </li>
+                <li>
+                    <a href="problems/244.html">Wet Chairs</a>
+                </li>
+                <li>
+                    <a href="problems/27.html">Ruckus League</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2015 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/244.html">Wet Chairs</a>
+                </li>
+                <li>
+                    <a href="problems/27.html">Ruckus League</a>
+                </li>
+                <li>
+                    <a href="problems/274.html">Snap Dragons III: Binary Snap</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2014 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/203.html">Pygmy Hippos</a>
+                </li>
+                <li>
+                    <a href="problems/199.html">Corey &#x27;s Party</a>
+                </li>
+                <li>
+                    <a href="problems/72.html">Chimera</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2014 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/378.html">Giant Hippos</a>
+                </li>
+                <li>
+                    <a href="problems/72.html">Chimera</a>
+                </li>
+                <li>
+                    <a href="problems/131.html">Wormhole</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2013 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/220.html">Archery</a>
+                </li>
+                <li>
+                    <a href="problems/158.html">Frog</a>
+                </li>
+                <li>
+                    <a href="problems/295.html">Save-It</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2013 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/158.html">Frog</a>
+                </li>
+                <li>
+                    <a href="problems/295.html">Save-It</a>
+                </li>
+                <li>
+                    <a href="problems/172.html">Artclass</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2012 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/303.html">NORT</a>
+                </li>
+                <li>
+                    <a href="problems/250.html">Cabinet Shuffle</a>
+                </li>
+                <li>
+                    <a href="problems/117.html">King Arthur II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2012 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/283.html">Posters</a>
+                </li>
+                <li>
+                    <a href="problems/250.html">Cabinet Shuffle</a>
+                </li>
+                <li>
+                    <a href="problems/48.html">Awesome Frog</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2011 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/262.html">Pirates</a>
+                </li>
+                <li>
+                    <a href="problems/300.html">Sleight of Hand</a>
+                </li>
+                <li>
+                    <a href="problems/246.html">Tickets</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2011 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/268.html">Alien</a>
+                </li>
+                <li>
+                    <a href="problems/162.html">Slicing Paradise</a>
+                </li>
+                <li>
+                    <a href="problems/296.html">Restaurants II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2010 (Intermediate)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/212.html">Ninjas</a>
+                </li>
+                <li>
+                    <a href="problems/107.html">Choreography</a>
+                </li>
+                <li>
+                    <a href="problems/57.html">Oil</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2010 (Senior)</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/226.html">Heatwave</a>
+                </li>
+                <li>
+                    <a href="problems/247.html">Snap Dragons</a>
+                </li>
+                <li>
+                    <a href="problems/230.html">Island</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2009 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/10.html">Travelling Salesperson</a>
+                </li>
+                <li>
+                    <a href="problems/39.html">Nomnomnom</a>
+                </li>
+                <li>
+                    <a href="problems/70.html">Safe Cracking</a>
+                </li>
+                <li>
+                    <a href="problems/301.html">Carmen Sanfrancisco</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2009 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/39.html">Nomnomnom</a>
+                </li>
+                <li>
+                    <a href="problems/56.html">Treasure Hunt</a>
+                </li>
+                <li>
+                    <a href="problems/301.html">Carmen Sanfrancisco</a>
+                </li>
+                <li>
+                    <a href="problems/62.html">No (One) Left</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2008 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/309.html">Ladybugs</a>
+                </li>
+                <li>
+                    <a href="problems/149.html">Atlantis Rising</a>
+                </li>
+                <li>
+                    <a href="problems/261.html">Settling Debts</a>
+                </li>
+                <li>
+                    <a href="problems/288.html">Crowd Surfing</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2008 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/261.html">Settling Debts</a>
+                </li>
+                <li>
+                    <a href="problems/288.html">Crowd Surfing</a>
+                </li>
+                <li>
+                    <a href="problems/21.html">Chocolate Shop</a>
+                </li>
+                <li>
+                    <a href="problems/319.html">Russian Dolls</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2007 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/34.html">Wetlands</a>
+                </li>
+                <li>
+                    <a href="problems/6.html">Superphone</a>
+                </li>
+                <li>
+                    <a href="problems/104.html">Mansion</a>
+                </li>
+                <li>
+                    <a href="problems/257.html">Invasion</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2007 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/104.html">Mansion</a>
+                </li>
+                <li>
+                    <a href="problems/257.html">Invasion</a>
+                </li>
+                <li>
+                    <a href="problems/272.html">Restaurants</a>
+                </li>
+                <li>
+                    <a href="problems/33.html">Air Drop</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2006 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/121.html">Fashion Statement</a>
+                </li>
+                <li>
+                    <a href="problems/90.html">Mouse Hunt</a>
+                </li>
+                <li>
+                    <a href="problems/24.html">Psychological Jujitsu</a>
+                </li>
+                <li>
+                    <a href="problems/221.html">Atlantis: The Beginning</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2006 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/74.html">Ants</a>
+                </li>
+                <li>
+                    <a href="problems/304.html">Spies V: Voices in the Dark</a>
+                </li>
+                <li>
+                    <a href="problems/221.html">Atlantis: The Beginning</a>
+                </li>
+                <li>
+                    <a href="problems/278.html">Election</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2005 (Intermediate)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/175.html">Cute Numbers</a>
+                </li>
+                <li>
+                    <a href="problems/99.html">Curry</a>
+                </li>
+                <li>
+                    <a href="problems/267.html">Landmark</a>
+                </li>
+                <li>
+                    <a href="problems/294.html">Sculpture</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO 2005 (Senior)</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/99.html">Curry</a>
+                </li>
+                <li>
+                    <a href="problems/98.html">Chimpanzee</a>
+                </li>
+                <li>
+                    <a href="problems/294.html">Sculpture</a>
+                </li>
+                <li>
+                    <a href="problems/67.html">Jigsaw</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIO Invitational 2026</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1759.html">Emptying Vaults</a>
+                </li>
+                <li>
+                    <a href="problems/1762.html">Conformity</a>
+                </li>
+                <li>
+                    <a href="problems/1760.html">Outbreak</a>
+                </li>
+                <li>
+                    <a href="problems/1761.html">Human LCD II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Alpha Contest 2024</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1373.html">Breaking Bars</a>
+                </li>
+                <li>
+                    <a href="problems/1376.html">Winter II</a>
+                </li>
+                <li>
+                    <a href="problems/1374.html">Mixing Madness</a>
+                </li>
+                <li>
+                    <a href="problems/1375.html">Jealousy II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Alpha Contest 2023</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1222.html">Chocolate Bar</a>
+                </li>
+                <li>
+                    <a href="problems/1216.html">Ecofriendly Trip</a>
+                </li>
+                <li>
+                    <a href="problems/1215.html">Sewers</a>
+                </li>
+                <li>
+                    <a href="problems/1223.html">Pearls</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Alpha Contest 2022</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1147.html">Ramp</a>
+                </li>
+                <li>
+                    <a href="problems/1141.html">Alternating Jumps</a>
+                </li>
+                <li>
+                    <a href="problems/1143.html">Hippo Marshes</a>
+                </li>
+                <li>
+                    <a href="problems/1146.html">Fair Meetings</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2025</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1532.html">Buildings</a>
+                </li>
+                <li>
+                    <a href="problems/1535.html">Retail Empire</a>
+                </li>
+                <li>
+                    <a href="problems/1534.html">Amazing Game II</a>
+                </li>
+                <li>
+                    <a href="problems/1533.html">Kth Number</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2024</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1381.html">Speed Friending</a>
+                </li>
+                <li>
+                    <a href="problems/1383.html">Overcycle</a>
+                </li>
+                <li>
+                    <a href="problems/1382.html">Curator Catastrophe</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2023</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1219.html">Sculpture III</a>
+                </li>
+                <li>
+                    <a href="problems/1224.html">Electrical Fault</a>
+                </li>
+                <li>
+                    <a href="problems/1221.html">Pinnacle</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2022</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1138.html">Winter</a>
+                </li>
+                <li>
+                    <a href="problems/1140.html">Lazy Hike</a>
+                </li>
+                <li>
+                    <a href="problems/1139.html">MAKE SQUARE</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2021</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/382.html">Maddy &#x27;s Party</a>
+                </li>
+                <li>
+                    <a href="problems/386.html">Darkcycle</a>
+                </li>
+                <li>
+                    <a href="problems/388.html">Collision Free Swarming</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2015</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/219.html">Friendly</a>
+                </li>
+                <li>
+                    <a href="problems/118.html">Going Home</a>
+                </li>
+                <li>
+                    <a href="problems/81.html">Riding Jetstreams</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2014</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/108.html">The Treeless Trees</a>
+                </li>
+                <li>
+                    <a href="problems/249.html">Art, Key, Texture</a>
+                </li>
+                <li>
+                    <a href="problems/136.html">Memes</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2013</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/259.html">Flatman &#x27;s Tower</a>
+                </li>
+                <li>
+                    <a href="problems/277.html">Flight Planning II</a>
+                </li>
+                <li>
+                    <a href="problems/312.html">Vitamin D</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2012</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/95.html">Time Warp</a>
+                </li>
+                <li>
+                    <a href="problems/84.html">Hopscootch</a>
+                </li>
+                <li>
+                    <a href="problems/170.html">Negotiations</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2011</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/182.html">World Bus Driving Championships</a>
+                </li>
+                <li>
+                    <a href="problems/248.html">Kiwileaks</a>
+                </li>
+                <li>
+                    <a href="problems/1.html">The Terrifying Canary-Bird</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2010</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/58.html">Nomnomnomnom: Can Has Dessert?</a>
+                </li>
+                <li>
+                    <a href="problems/269.html">Clam Oil</a>
+                </li>
+                <li>
+                    <a href="problems/188.html">Budgie Shots</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2009</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/171.html">Space Invaders</a>
+                </li>
+                <li>
+                    <a href="problems/102.html">IOI Team Selection</a>
+                </li>
+                <li>
+                    <a href="problems/52.html">Frogs</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2008</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/144.html">Diva III: A Note Gone Sour</a>
+                </li>
+                <li>
+                    <a href="problems/163.html">Sunday Drive</a>
+                </li>
+                <li>
+                    <a href="problems/78.html">Train Network</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2007</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/119.html">Snurgle Holders</a>
+                </li>
+                <li>
+                    <a href="problems/284.html">Cats III: Off with their heads</a>
+                </li>
+                <li>
+                    <a href="problems/306.html">Trains</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2006</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/200.html">Spies IV: The Case of the Missing Subtitle</a>
+                </li>
+                <li>
+                    <a href="problems/276.html">Pipes</a>
+                </li>
+                <li>
+                    <a href="problems/36.html">Hard Drive</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">ACIO 2025</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1614.html">IOI Team Announcement</a>
+                </li>
+                <li>
+                    <a href="problems/1613.html">Houses</a>
+                </li>
+                <li>
+                    <a href="problems/1615.html">Treerayser</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2026</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1663.html">BreadCrumbs</a>
+                </li>
+                <li>
+                    <a href="problems/1665.html">Hedge Maze III</a>
+                </li>
+                <li>
+                    <a href="problems/1664.html">Perfection</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2025</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1538.html">Arrayser</a>
+                </li>
+                <li>
+                    <a href="problems/1536.html">Flooding</a>
+                </li>
+                <li>
+                    <a href="problems/1537.html">Tree Dash</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2024</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1394.html">Beacons</a>
+                </li>
+                <li>
+                    <a href="problems/1393.html">Maximum Matrix</a>
+                </li>
+                <li>
+                    <a href="problems/1392.html">Hedge Maze II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2023</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1220.html">Bifrost</a>
+                </li>
+                <li>
+                    <a href="problems/1218.html">Bongi</a>
+                </li>
+                <li>
+                    <a href="problems/1217.html">Hedge Maze</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2022</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1145.html">Audition</a>
+                </li>
+                <li>
+                    <a href="problems/1144.html">Koh-Lanta</a>
+                </li>
+                <li>
+                    <a href="problems/1142.html">Crop Circles</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2021</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1061.html">Telefrogs</a>
+                </li>
+                <li>
+                    <a href="problems/1059.html">River II</a>
+                </li>
+                <li>
+                    <a href="problems/1062.html">Lucky Symbols</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2020</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/80.html">Footwork</a>
+                </li>
+                <li>
+                    <a href="problems/213.html">Loss of Balance</a>
+                </li>
+                <li>
+                    <a href="problems/2.html">Emergency Reinforcement</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2019</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/152.html">Papa and Baby Frog</a>
+                </li>
+                <li>
+                    <a href="problems/38.html">Coloured Walkway</a>
+                </li>
+                <li>
+                    <a href="problems/138.html">Nav</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2018</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/87.html">Shadow Architecture</a>
+                </li>
+                <li>
+                    <a href="problems/159.html">Greed</a>
+                </li>
+                <li>
+                    <a href="problems/1467.html">Balancing Sculptures</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2017</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/280.html">Pair Programming</a>
+                </li>
+                <li>
+                    <a href="problems/51.html">Pyramid Cake</a>
+                </li>
+                <li>
+                    <a href="problems/198.html">Optimal Delivery</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2016</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/105.html">Hooliganism</a>
+                </li>
+                <li>
+                    <a href="problems/207.html">No Ball</a>
+                </li>
+                <li>
+                    <a href="problems/1468.html">Beacons</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2015</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/231.html">Pam-can Retires</a>
+                </li>
+                <li>
+                    <a href="problems/317.html">The Nightlight</a>
+                </li>
+                <li>
+                    <a href="problems/323.html">Frequent Flyer</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2014</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/125.html">Network System Administration</a>
+                </li>
+                <li>
+                    <a href="problems/290.html">Connect</a>
+                </li>
+                <li>
+                    <a href="problems/120.html">Super Maria II: Another Castle</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2013</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/93.html">Algo-Fu</a>
+                </li>
+                <li>
+                    <a href="problems/291.html">Super Maria</a>
+                </li>
+                <li>
+                    <a href="problems/155.html">Torusia</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2012</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/316.html">Master Chef</a>
+                </li>
+                <li>
+                    <a href="problems/157.html">Happy Feet</a>
+                </li>
+                <li>
+                    <a href="problems/77.html">Blackout</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2011</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/292.html">Bookshelf</a>
+                </li>
+                <li>
+                    <a href="problems/305.html">House of a Thousand Blades</a>
+                </li>
+                <li>
+                    <a href="problems/71.html">Life</a>
+                </li>
+                <li>
+                    <a href="problems/189.html">The Virus</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2010</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/151.html">The FARIO Incident</a>
+                </li>
+                <li>
+                    <a href="problems/116.html">ABC</a>
+                </li>
+                <li>
+                    <a href="problems/229.html">Dating Site IT</a>
+                </li>
+                <li>
+                    <a href="problems/313.html">Human LCD</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2009</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/169.html">Bookshop</a>
+                </li>
+                <li>
+                    <a href="problems/218.html">Toy Factory</a>
+                </li>
+                <li>
+                    <a href="problems/31.html">Memories</a>
+                </li>
+                <li>
+                    <a href="problems/282.html">Fragrance</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2008</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/302.html">Graffiti</a>
+                </li>
+                <li>
+                    <a href="problems/232.html">Sledges</a>
+                </li>
+                <li>
+                    <a href="problems/287.html">Rock Climbing</a>
+                </li>
+                <li>
+                    <a href="problems/73.html">Leaf Blower</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2007</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/46.html">Rescue Robot</a>
+                </li>
+                <li>
+                    <a href="problems/293.html">Secret chamber of the Giza pyramid</a>
+                </li>
+                <li>
+                    <a href="problems/76.html">Architecture</a>
+                </li>
+                <li>
+                    <a href="problems/9.html">Global Warming</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2006</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/227.html">Guards</a>
+                </li>
+                <li>
+                    <a href="problems/206.html">Escape from Civilisation</a>
+                </li>
+                <li>
+                    <a href="problems/275.html">Belts</a>
+                </li>
+                <li>
+                    <a href="problems/235.html">Lucky Wheels of Doom</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2005</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/19.html">Mobile Construction Set</a>
+                </li>
+                <li>
+                    <a href="problems/35.html">Monkey Tour</a>
+                </li>
+                <li>
+                    <a href="problems/208.html">River</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">FARIO 2004</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/148.html">Stargazing</a>
+                </li>
+                <li>
+                    <a href="problems/123.html">Chariot Race</a>
+                </li>
+                <li>
+                    <a href="problems/264.html">Blue</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Selection Exam 2004, Day 1</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/224.html">Clocks</a>
+                </li>
+                <li>
+                    <a href="problems/110.html">Jogging</a>
+                </li>
+                <li>
+                    <a href="problems/65.html">Reactor</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Selection Exam 2003, Day 1</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/167.html">Conveyor Belts</a>
+                </li>
+                <li>
+                    <a href="problems/176.html">Lab Session</a>
+                </li>
+                <li>
+                    <a href="problems/281.html">Conga Line</a>
+                </li>
+                <li>
+                    <a href="problems/86.html">Monsters</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Selection Exam 2003, Day 2</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/88.html">Taxis</a>
+                </li>
+                <li>
+                    <a href="problems/260.html">Chocolate II</a>
+                </li>
+                <li>
+                    <a href="problems/145.html">Social Engineering</a>
+                </li>
+                <li>
+                    <a href="problems/79.html">Pancakes II</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Selection Exam 1999</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/179.html">Powers of Two</a>
+                </li>
+                <li>
+                    <a href="problems/94.html">Monogrammed Serviettes</a>
+                </li>
+                <li>
+                    <a href="problems/103.html">Night Walk</a>
+                </li>
+                <li>
+                    <a href="problems/196.html">Measuring Jugs</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Graph Theory - Depth First Search (Challenge)</span>
+                <span class="set-count">2</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/117.html">King Arthur II</a>
+                </li>
+                <li>
+                    <a href="problems/301.html">Carmen Sanfrancisco</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Sorted Stacks</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1330.html">Next Higher Building</a>
+                </li>
+                <li>
+                    <a href="problems/1199.html">Showmatch</a>
+                </li>
+                <li>
+                    <a href="problems/1201.html">Largest Rectangle in a Histogram</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">C++ Practice</span>
+                <span class="set-count">5</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1309.html">Addition (C++ Only)</a>
+                </li>
+                <li>
+                    <a href="problems/1308.html">Sitting or Standing (C++ Only)</a>
+                </li>
+                <li>
+                    <a href="problems/1307.html">Counting to Infinity (C++ Only)</a>
+                </li>
+                <li>
+                    <a href="problems/1306.html">Triple Hunting (C++ Only)</a>
+                </li>
+                <li>
+                    <a href="problems/1310.html">A Dish Best Served Cold (C++ Only)</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Implementation Problems</span>
+                <span class="set-count">9</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1106.html">Bernard &#x27;s Magic Needles</a>
+                </li>
+                <li>
+                    <a href="problems/1105.html">A Not So Simple Sort</a>
+                </li>
+                <li>
+                    <a href="problems/1111.html">Pie a la Mode</a>
+                </li>
+                <li>
+                    <a href="problems/745.html">Stacks</a>
+                </li>
+                <li>
+                    <a href="problems/752.html">Queues</a>
+                </li>
+                <li>
+                    <a href="problems/1107.html">Bracket Matching</a>
+                </li>
+                <li>
+                    <a href="problems/872.html">Twin Prime Conjecture</a>
+                </li>
+                <li>
+                    <a href="problems/947.html">Pairs</a>
+                </li>
+                <li>
+                    <a href="problems/1104.html">Swapsies</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Basic Graphs</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/1108.html">Adjacency Lists</a>
+                </li>
+                <li>
+                    <a href="problems/738.html">Gossip Chains</a>
+                </li>
+                <li>
+                    <a href="problems/659.html">Quicksort</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Brute Force</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/951.html">Oddjobs</a>
+                </li>
+                <li>
+                    <a href="problems/935.html">Tiling</a>
+                </li>
+                <li>
+                    <a href="problems/978.html">King Arthur</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">2013 SoE Beta Trial Exam</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/dec13zigging.html">Zigging</a>
+                </li>
+                <li>
+                    <a href="problems/dec13beading.html">Beading</a>
+                </li>
+                <li>
+                    <a href="problems/dec13treasure.html">Catacombs and Treasure!</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">2020 SS Beta - Range Trees</span>
+                <span class="set-count">2</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/apr20neptune.html">Mapping Neptune</a>
+                </li>
+                <li>
+                    <a href="problems/apr20maria.html">Super Maria Univers</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">2020 SS Beta - Interactives</span>
+                <span class="set-count">2</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/apr20hats.html">Hats</a>
+                </li>
+                <li>
+                    <a href="problems/apr20cave.html">Cave Illumination</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">2020 SS Beta - Other</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/apr20jim.html">Jim Thomas</a>
+                </li>
+                <li>
+                    <a href="problems/apr20heaps.html">Arranging Heaps</a>
+                </li>
+                <li>
+                    <a href="problems/apr20citizen.html">Citizenship</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Selection Exam 2012</span>
+                <span class="set-count">1</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/seln12career.html">Career Planning</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">2005 May Problems</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/monthly05p1.html">Anagrammatic Primes</a>
+                </li>
+                <li>
+                    <a href="problems/monthly05p2.html">Packing Pentominoes</a>
+                </li>
+                <li>
+                    <a href="problems/monthly05p3.html">Nine Clocks</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Stacks</span>
+                <span class="set-count">1</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/precamp2.html">RPN Calc</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">Data Structures</span>
+                <span class="set-count">6</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/dsrangetreeupdates.html">Min Tree II (Updated)</a>
+                </li>
+                <li>
+                    <a href="problems/dsfenwickxor.html">XOR Array</a>
+                </li>
+                <li>
+                    <a href="problems/dsinversioncounting.html">Inversion Counting</a>
+                </li>
+                <li>
+                    <a href="problems/dslazyupdate.html">Range queries and updates</a>
+                </li>
+                <li>
+                    <a href="problems/dssupplies.html">Store Supplies</a>
+                </li>
+                <li>
+                    <a href="problems/dscannons.html">Cannons</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2016</span>
+                <span class="set-count">1</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aiio16greece.html">Danilee Kelly Visits Greece</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIIO 2020</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aiio20metro.html">Metropole</a>
+                </li>
+                <li>
+                    <a href="problems/aiio20lbot.html">L-Bots</a>
+                </li>
+                <li>
+                    <a href="problems/aiio20purview.html">Purview</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 1998</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aic98p1.html">Shopping Malls</a>
+                </li>
+                <li>
+                    <a href="problems/aic98p2.html">Anagram Solver</a>
+                </li>
+                <li>
+                    <a href="problems/aic98p3.html">Building Integers</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 1999</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/795.html">Hailstone Sequences</a>
+                </li>
+                <li>
+                    <a href="problems/aic99p2.html">Hunt-a-Word</a>
+                </li>
+                <li>
+                    <a href="problems/aic99p3.html">Cartography</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 2000</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aic00p1.html">Academic Espionage</a>
+                </li>
+                <li>
+                    <a href="problems/aic00p2.html">Keeping Secrets</a>
+                </li>
+                <li>
+                    <a href="problems/aic00p3.html">Analysing Bach</a>
+                </li>
+                <li>
+                    <a href="problems/aic00p4.html">Displaying Paintings</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 2001</span>
+                <span class="set-count">4</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aic01p1.html">Flowers</a>
+                </li>
+                <li>
+                    <a href="problems/aic01p2.html">Cartography III</a>
+                </li>
+                <li>
+                    <a href="problems/aic01p3.html">Spies</a>
+                </li>
+                <li>
+                    <a href="problems/aic01p4.html">Mobiles</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 2002</span>
+                <span class="set-count">3</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aic02p1.html">Halloween</a>
+                </li>
+                <li>
+                    <a href="problems/aic02p2.html">Cartography II</a>
+                </li>
+                <li>
+                    <a href="problems/aic02p3.html">Bureaucratic Bungling</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 2003</span>
+                <span class="set-count">2</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aic03p2.html">Word Wrap</a>
+                </li>
+                <li>
+                    <a href="problems/aic03p3.html">Stacking Numbers</a>
+                </li>
+            </ul>
+        </details>
+        <details class="set-box">
+            <summary class="set-summary">
+                <span class="set-left">AIC 2004</span>
+                <span class="set-count">5</span>
+            </summary>
+            <ul class="prob-list">
+                <li>
+                    <a href="problems/aic04p1.html">Bugs</a>
+                </li>
+                <li>
+                    <a href="problems/aic04p2.html">AFL</a>
+                </li>
+                <li>
+                    <a href="problems/aic04p3.html">Atlantis</a>
+                </li>
+                <li>
+                    <a href="problems/aic04p4.html">Zig-Zag Cipher</a>
+                </li>
+                <li>
+                    <a href="problems/aic04p5.html">Bouncy Ball</a>
+                </li>
+            </ul>
+        </details>
+        <script>
+            document.getElementById("expand-all").addEventListener("click", () => {
+                document.querySelectorAll("details.set-box").forEach(d => d.open = true);
+            }
+            );
+            document.getElementById("collapse-all").addEventListener("click", () => {
+                document.querySelectorAll("details.set-box").forEach(d => d.open = false);
+            }
+            );
+        </script>
+    </body>
+</html>
